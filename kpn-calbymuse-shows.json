@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-11-26T09:38:09+09:00",
+  "exportedAt": "2026-11-29T06:38:08+09:00",
   "catalogCounts": {
     "main": 85,
     "reference": 0,
@@ -5392,18 +5392,18 @@
       },
       "rawPrices": [
         {
-          "type": "中学生以上）",
+          "type": "一般",
           "amount": 2500,
           "priceTiming": "unknown"
         },
         {
-          "type": "4歳〜小学生）",
+          "type": "こども",
           "amount": 1000,
           "priceTiming": "unknown"
         }
       ],
       "rawData": {
-        "entryText": "青年団 子ども参加型演劇『サンタクロース会議』 — 12/19（土）14:00、12/20（日）11:00／14:00、四日市市文化会館 第1ホール舞台上（三重県四日市市安島2-5-3）。作・演出：平田オリザ。上演時間約60分、受付は開演40分前・開場20分前。全自由席、一般（中学生以上）2,500円、こども（4歳〜小学生）1,000円（3歳以下入場不可）。主催：公益財団法人四日市市文化まちづくり財団。",
+        "entryText": "青年団 子ども参加型演劇『サンタクロース会議』 — 12/19（土）14:00、12/20（日）11:00／14:00、四日市市文化会館 第1ホール舞台上（三重県四日市市安島2-5-3）。作・演出：平田オリザ。上演時間約60分、受付は開演40分前・開場20分前。全自由席、一般2,500円（中学生以上）、こども1,000円（4歳〜小学生）（3歳以下入場不可）。主催：公益財団法人四日市市文化まちづくり財団。",
         "dateText": "12月19日（土）〜20日（日）",
         "region": "三重県四日市市",
         "catalogId": "mie-12-2",
@@ -6129,10 +6129,10 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-19",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
-          "url": "https://teket.jp/2372/80432",
+          "url": "https://www.bunka758.or.jp/event/headquarters/details/post_493.html",
           "observedAt": "2026-11-19"
         }
       ],
@@ -6158,8 +6158,24 @@
           "venueAddress": "愛知県名古屋市中村区中村町字茶ノ木25番地"
         },
         "scheduleInfo": {
-          "performances": [],
-          "scheduleDetails": "開演時刻は未確認のため個別日時は生成していない"
+          "performances": [
+            {
+              "dateTime": "2027-01-09T15:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-09T18:30:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-10T11:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-10T15:00:00+09:00",
+              "notes": ""
+            }
+          ]
         },
         "ticketInfo": {
           "prices": [],
@@ -6171,16 +6187,34 @@
           ]
         },
         "linksInfo": {
-          "relatedLinks": []
+          "relatedLinks": [],
+          "officialHp": "https://www.bunka758.or.jp/event/headquarters/details/post_493.html"
         },
         "miscInfo": {}
       },
-      "rawPrices": [],
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 3500,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "友の会会員",
+          "amount": 3200,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "高校生以下",
+          "amount": 1500,
+          "priceTiming": "unknown"
+        }
+      ],
       "rawData": {
-        "entryText": "花咲『あしながおじさん〜影のなかのあなた〜』 — 1/9（土）・10（日）、中村文化小劇場。脚本・演出：市岡貴子。開演時刻・料金は未確認。",
+        "entryText": "花咲『あしながおじさん〜影のなかのあなた〜』 — 1/9（土）15:00／18:30、1/10（日）11:00／15:00（全4回）、中村文化小劇場。脚本・演出：市岡貴子。全自由席 一般3,500円、友の会会員3,200円、高校生以下1,500円。未就学児入場不可。",
         "dateText": "1月9日（土）〜10日（日）",
         "region": "愛知県名古屋市",
-        "catalogId": "ext16-0101"
+        "catalogId": "ext16-0101",
+        "sourceType": "公式サイト"
       }
     },
     {
@@ -6346,10 +6380,10 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-19",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
-          "url": "https://koubo.art-monosashi.com/koubo/yokkaichi_ginga_tetsudo_no_yoru_audition.html",
+          "url": "https://yonbun.com/event/5677/",
           "observedAt": "2026-11-19"
         }
       ],
@@ -6374,30 +6408,45 @@
           "venueAddress": "三重県四日市市安島2丁目5-3"
         },
         "scheduleInfo": {
-          "performances": [],
-          "scheduleDetails": "開演時刻は未確認のため個別日時は生成していない"
+          "performances": [
+            {
+              "dateTime": "2027-02-13T14:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-14T14:00:00+09:00",
+              "notes": ""
+            }
+          ]
         },
         "ticketInfo": {
           "prices": [],
           "bookingUrls": []
         },
         "linksInfo": {
-          "relatedLinks": [
-            {
-              "title": "公募情報サイト",
-              "url": "https://koubo.art-monosashi.com/koubo/yokkaichi_ginga_tetsudo_no_yoru_audition.html"
-            }
-          ]
+          "relatedLinks": [],
+          "officialHp": "https://yonbun.com/event/5677/"
         },
         "miscInfo": {}
       },
-      "rawPrices": [],
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 2500,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "U-22",
+          "amount": 1000,
+          "priceTiming": "unknown"
+        }
+      ],
       "rawData": {
-        "entryText": "劇場版『銀河鉄道の夜』 — 2/13（土）・14（日）、四日市市文化会館 第2ホール（三重県四日市市）。開演時刻・料金は未確認。原作：宮澤賢治。四日市市文化まちづくり財団の市民参画型事業として、公募オーディションで選ばれた市民キャストとともに製作する劇場版（前年度のリーディング公演を発展させたもの）。",
+        "entryText": "劇場版『銀河鉄道の夜』 — 2/13（土）14:00、2/14（日）14:00（両日とも13:30開場）、四日市市文化会館 第2ホール（三重県四日市市）。一般2,500円／U-22 1,000円（日付指定・全席自由・税込）。一般販売は2026-11-28 10:00開始。原作：宮澤賢治。四日市市文化まちづくり財団の市民参画型事業として、公募オーディションで選ばれた市民キャストとともに製作する劇場版（前年度のリーディング公演を発展させたもの）。",
         "dateText": "2月13日（土）〜14日（日）",
         "region": "三重県四日市市",
         "catalogId": "ext16-0104",
-        "sourceType": "公募情報サイト"
+        "sourceType": "公式サイト"
       }
     },
     {
@@ -6458,7 +6507,9 @@
               "dateTime": "2027-02-21T16:30:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "runningTime": "45分",
+          "doorsOpen": "45分前"
         },
         "ticketInfo": {
           "prices": [],
@@ -6480,10 +6531,20 @@
           "type": "A席",
           "amount": 3500,
           "priceTiming": "unknown"
+        },
+        {
+          "type": "S席",
+          "amount": 4000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "A席",
+          "amount": 3000,
+          "priceTiming": "unknown"
         }
       ],
       "rawData": {
-        "entryText": "名古屋市文化振興事業団 2027年企画公演 ミュージカル『シークレット・ガーデン』 — 2/19（金）13:30／18:30、2/20（土）11:30／16:30、2/21（日）11:30／16:30（全6公演）、青少年文化センター アートピアホール（中区・ナディアパーク11階）。S席4,500円／A席3,500円。原作：F.H.バーネット『秘密の花園』、脚本・作詞：マーシャ・ノーマン、音楽：ルーシー・サイモン、演出・振付：松本和宜、音楽監督・指揮：齋藤友香理。事業団の総合舞台芸術公演シリーズ第42作（オーディションでキャストを選出する地元製作ミュージカル）。",
+        "entryText": "名古屋市文化振興事業団 2027年企画公演 ミュージカル『シークレット・ガーデン』 — 2/19（金）13:30／18:30、2/20（土）11:30／16:30、2/21（日）11:30／16:30（全6公演）、青少年文化センター アートピアホール（中区・ナディアパーク11階）。S席4,500円／A席3,500円。原作：F.H.バーネット『秘密の花園』、脚本・作詞：マーシャ・ノーマン、音楽：ルーシー・サイモン、演出・振付：松本和宜、音楽監督・指揮：齋藤友香理。事業団の総合舞台芸術公演シリーズ第42作（オーディションでキャストを選出する地元製作ミュージカル）。ダブルキャスト：♣組は2/19 13:30・2/20 16:30・2/21 11:30、♥組は2/19 18:30・2/20 11:30・2/21 16:30に出演（無印は全日程出演）。一般発売は2026-11-25 9:00〜（teket）。割引料金は、S席4,000円／A席3,000円（友の会・障がい者等・大学生（25歳）以下）。未就学児入場不可。開場は各回45分前。",
         "dateText": "2月19日（金）〜21日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "ext16-0105",
@@ -6680,7 +6741,16 @@
           "venueAddress": "三重県津市上浜町3丁目51"
         },
         "scheduleInfo": {
-          "performances": []
+          "performances": [
+            {
+              "dateTime": "2027-01-16T19:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-17T13:00:00+09:00",
+              "notes": ""
+            }
+          ]
         },
         "ticketInfo": {
           "prices": [],
@@ -6699,7 +6769,7 @@
           "priceTiming": "unknown"
         },
         {
-          "type": "25歳以下）",
+          "type": "ユース",
           "amount": 2000,
           "priceTiming": "unknown"
         },
@@ -6709,13 +6779,13 @@
           "priceTiming": "unknown"
         },
         {
-          "type": "13:00",
+          "type": "無料）・試演会",
           "amount": 1000,
           "priceTiming": "unknown"
         }
       ],
       "rawData": {
-        "entryText": "下鴨車窓『マクマモタイキデ』 — 1/16（土）19:00、1/17（日）13:00、津あけぼの座（三重県津市）。脚本・演出：田辺剛、出演：岡田菜見、福井菜月。一般3,000円、ユース（25歳以下）2,000円、試演会参加者1,000円。津あけぼの座開館20周年記念事業「Aゲキシリーズ」。1/16は終演後トークゲストあり。関連企画：稽古場見学会1/6〜8各19:00〜20:00（無料）・試演会1/9 19:00／1/10 13:00（1,000円）、四日市市三浜文化会館 練習室D。",
+        "entryText": "下鴨車窓『マクマモタイキデ』 — 1/16（土）19:00、1/17（日）13:00、津あけぼの座（三重県津市）。脚本・演出：田辺剛、出演：岡田菜見、福井菜月。一般3,000円、ユース2,000円（25歳以下）、試演会参加者1,000円。津あけぼの座開館20周年記念事業「Aゲキシリーズ」。1/16は終演後トークゲストあり。関連企画：稽古場見学会1/6〜8各19:00〜20:00（無料）・試演会1,000円（1月9日19時／1月10日13時）、四日市市三浜文化会館 練習室D。",
         "dateText": "1月16日（土）〜17日（日）",
         "region": "三重県津市",
         "catalogId": "wk1122-03",
