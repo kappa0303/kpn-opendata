@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-11-29T06:38:08+09:00",
+  "exportedAt": "2026-11-30T08:03:33+09:00",
   "catalogCounts": {
-    "main": 85,
+    "main": 86,
     "reference": 0,
     "needs_review": 0,
-    "total": 85
+    "total": 86
   },
   "items": [
     {
@@ -7619,6 +7619,110 @@
         "region": "愛知県名古屋市",
         "catalogId": "wk1125-01",
         "sourceType": "公式X"
+      }
+    },
+    {
+      "externalId": "muse-260100",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-11-30",
+      "verificationStatus": "unverified",
+      "sources": [
+        {
+          "url": "https://twitcasting.tv/c:3eicho_live/shopcart/464506",
+          "observedAt": "2026-11-30"
+        }
+      ],
+      "period": {
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-08"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "三栄町LIVE×黒川一将プロデュースvol.3",
+          "performanceName": "『ゆきどけと、ともに』名古屋公演",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "ゆきどけと、ともに",
+              "cast": "曽我あいり\n高梨未羽\n中山卓哉\n中村優希\n緋山輝\n髙橋孝太朗\n大嶋紅芸\n沼田結衣"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "ナンジャーレ",
+          "venueAddress": "愛知県名古屋市中村区亀島2-26-5"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2026-12-04T19:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-05T14:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-05T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-06T13:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-06T17:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-07T19:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-08T14:00:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [
+            {
+              "type": "一般",
+              "advancePrice": 3500,
+              "doorPrice": 4000
+            }
+          ],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "ツイキャス（公式ショップ）",
+              "url": "https://twitcasting.tv/c:3eicho_live/shopcart/464506"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 3500,
+          "priceTiming": "advance"
+        },
+        {
+          "type": "一般",
+          "amount": 4000,
+          "priceTiming": "door"
+        }
+      ],
+      "rawData": {
+        "entryText": "三栄町LIVE×黒川一将プロデュースvol.3『ゆきどけと、ともに』名古屋公演 — 12/4（金）19:00、12/5（土）14:00／18:00、12/6（日）13:00／17:00、12/7（月）19:00、12/8（火）14:00（全7ステージ）、ナンジャーレ（中村区・亀島）。脚色・演出：黒川一将。出演：曽我あいり、高梨未羽、中山卓哉、中村優希、緋山輝、髙橋孝太朗、大嶋紅芸、沼田結衣。前売3,500円（指定席）、当日4,000円。12/5 18:00は配信公演（配信チケット3,500円、生配信＋アーカイブ配信で2週間視聴可能）。受付・開場は開演三十分前。未就学児入場不可。上演時間は未確認。予約はStageTicks（フルURLは未確認）。",
+        "dateText": "12月4日（金）〜8日（火）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1130-01",
+        "sourceType": "ツイキャス（公式ショップ）"
       }
     }
   ]
