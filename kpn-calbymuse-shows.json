@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-12-02T05:13:08+09:00",
+  "exportedAt": "2026-12-06T05:12:06+09:00",
   "catalogCounts": {
-    "main": 86,
+    "main": 89,
     "reference": 0,
     "needs_review": 0,
-    "total": 86
+    "total": 89
   },
   "items": [
     {
@@ -1162,7 +1162,7 @@
               "notes": ""
             }
           ],
-          "runningTime": "30分",
+          "runningTime": "90分",
           "doorsOpen": "30分前"
         },
         "ticketInfo": {
@@ -3934,7 +3934,6 @@
               "notes": "B"
             }
           ],
-          "runningTime": "30分",
           "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
@@ -4842,7 +4841,7 @@
       "verificationStatus": "verified",
       "sources": [
         {
-          "url": "https://bunkanoie.jp/",
+          "url": "https://bunkanoie.jp/archives/9000",
           "observedAt": "2026-11-13"
         }
       ],
@@ -4871,7 +4870,8 @@
               "dateTime": "2026-12-17T19:00:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
           "prices": [],
@@ -4879,7 +4879,7 @@
         },
         "linksInfo": {
           "relatedLinks": [],
-          "officialHp": "https://bunkanoie.jp/"
+          "officialHp": "https://bunkanoie.jp/archives/9000"
         },
         "miscInfo": {}
       },
@@ -4907,7 +4907,7 @@
         }
       ],
       "rawData": {
-        "entryText": "劇団サカナデ『この音はどこまで』再演 — 12/17 19:00、長久手市文化の家 風のホール（長久手市）。一般2,000円、フレンズ会員1,800円、22歳以下1,000円、中学生以下無料（前売・当日同額）。",
+        "entryText": "劇団サカナデ『この音はどこまで』再演 — 12/17 19:00、長久手市文化の家 風のホール（長久手市）。一般2,000円、フレンズ会員1,800円、22歳以下1,000円、中学生以下無料（前売・当日同額）。開場は開演30分前（18:30）。",
         "dateText": "12月17日（木）",
         "region": "愛知県長久手市",
         "catalogId": "aichi-12-15",
@@ -5079,7 +5079,9 @@
               "dateTime": "2026-12-20T15:00:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "runningTime": "約1時間40分",
+          "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
           "prices": [
@@ -5099,7 +5101,12 @@
               "doorPrice": null
             }
           ],
-          "bookingUrls": []
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://kuhchukuhchi.corich.co/os10/nishihe"
+            }
+          ]
         },
         "linksInfo": {
           "relatedLinks": [
@@ -5127,10 +5134,25 @@
           "type": "高校生以下",
           "amount": 1000,
           "priceTiming": "advance"
+        },
+        {
+          "type": "一般",
+          "amount": 4000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "U22",
+          "amount": 2400,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "高校生以下",
+          "amount": 1200,
+          "priceTiming": "unknown"
         }
       ],
       "rawData": {
-        "entryText": "空宙空地 O×S 10周年記念公演『西へ』 — 12/18 19:00、12/19 14:00／18:00、12/20 11:00／15:00、東文化小劇場（東区）。作・演出：関戸哲也。前売 一般3,800円、U22 2,200円、高校生以下1,000円。",
+        "entryText": "空宙空地 O×S 10周年記念公演『西へ』 — 12/18 19:00、12/19 14:00／18:00、12/20 11:00／15:00、東文化小劇場（東区）。作・演出：関戸哲也。前売 一般3,800円、U22 2,200円、高校生以下1,000円。当日券は各前売＋200円（一般4,000円・U22 2,400円・高校生以下1,200円、空席がある場合のみ・現金支払いのみ）。上演時間 約1時間40分（休憩なし）。受付開始は開演40分前、開場は開演30分前。未就学児入場不可。",
         "dateText": "12月18日（金）〜20日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "aichi-12-17",
@@ -6034,7 +6056,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-18",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://natalie.mu/stage/news/695535",
@@ -6064,8 +6086,14 @@
           "venueAddress": "愛知県名古屋市千種区池下1-11-11 スタチオン池下2階"
         },
         "scheduleInfo": {
-          "performances": [],
-          "scheduleDetails": "開演時刻は未確認のため個別日時は生成していない"
+          "performances": [
+            {
+              "dateTime": "2027-01-15T19:30:00+09:00",
+              "notes": ""
+            }
+          ],
+          "runningTime": "約100分",
+          "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
           "prices": [],
@@ -6081,9 +6109,20 @@
         },
         "miscInfo": {}
       },
-      "rawPrices": [],
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 3800,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "U-23",
+          "amount": 1000,
+          "priceTiming": "unknown"
+        }
+      ],
       "rawData": {
-        "entryText": "旅する劇ほお 第1回公演『木挽町のハロゲンランプ』 — 1/15、シアターココ（千種区・池下）。作・演出：尾﨑優人、出演：田中穂先（一人芝居）。開演時刻・料金は未確認。",
+        "entryText": "旅する劇ほお 第1回公演『木挽町のハロゲンランプ』 — 1/15 19:30、シアターココ（千種区・池下）。作・演出：尾﨑優人、出演：田中穂先（一人芝居）。一般3,800円、U-23 1,000円（全席自由席、U-23は身分証提示）。取扱はローソンチケット（一般前売は12月1日22時開始済み）。上演時間 約100分予定、開場は開演30分前。東京公演は1/11〜13・1/16〜21、高円寺K'sスタジオ本館（名古屋は1/15のみ）。",
         "dateText": "1月15日（金）",
         "region": "愛知県名古屋市",
         "catalogId": "aichi-01-3",
@@ -6560,7 +6599,6 @@
               "notes": ""
             }
           ],
-          "runningTime": "45分",
           "doorsOpen": "45分前"
         },
         "ticketInfo": {
@@ -6868,7 +6906,9 @@
           "plays": [
             {
               "title": "欲望という名の電車",
-              "director": "山口茜"
+              "playwright": "テネシー・ウィリアムズ",
+              "director": "山口茜",
+              "cast": "清水由紀\n菅沼翔也\n安藤絵美\n尾﨑優人\n空沢しんか\n福田勝明\n佐治なげる\n夏目美和子\n堀江善弘ほか"
             }
           ]
         },
@@ -6892,7 +6932,7 @@
       },
       "rawPrices": [],
       "rawData": {
-        "entryText": "メニコン シアターAoi 芸術監督作品『欲望という名の電車』 — 3/12（金）〜14（日）、メニコン シアターAoi（中区）。テネシー・ウィリアムズ作、演出：山口茜、東海圏の俳優と共に上演。開演時刻・料金は未確認。",
+        "entryText": "メニコン シアターAoi 芸術監督作品『欲望という名の電車』 — 3/12〜14、メニコン シアターAoi（中区）。作：テネシー・ウィリアムズ、翻訳：小田島恒志、演出：山口茜。出演：清水由紀、菅沼翔也、安藤絵美、尾﨑優人、空沢しんか、福田勝明、佐治なげる、夏目美和子、堀江善弘ほか。全4ステージ予定。チケット一般販売は2027年1月16日10時スタート。開演時刻・料金は未確認。",
         "dateText": "3月12日（金）〜14日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "wk1122-12",
@@ -7242,7 +7282,6 @@
               "notes": ""
             }
           ],
-          "runningTime": "30分",
           "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
@@ -7478,7 +7517,7 @@
               "notes": "B"
             }
           ],
-          "runningTime": "30分",
+          "runningTime": "約1時間15分",
           "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
@@ -7775,6 +7814,259 @@
         "region": "愛知県名古屋市",
         "catalogId": "wk1130-01",
         "sourceType": "ツイキャス（公式ショップ）"
+      }
+    },
+    {
+      "externalId": "muse-270048",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-06",
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.bunka758.or.jp/event/headquarters/details/_saiyu_taisen.html",
+          "observedAt": "2026-12-06"
+        }
+      ],
+      "period": {
+        "startDate": "2027-01-09",
+        "endDate": "2027-01-11"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "カブキカフェナゴヤ座",
+          "performanceName": "超・極上ナゴヤカブキ SAIYU TAISEN",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "超・極上ナゴヤカブキ SAIYU TAISEN"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "アマノ芸術創造センター名古屋",
+          "venueAddress": "愛知県名古屋市東区葵一丁目3番27号"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2027-01-09T13:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-09T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-10T13:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-10T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-11T11:30:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-11T16:30:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "情報元",
+              "url": "https://www.bunka758.or.jp/event/headquarters/details/_saiyu_taisen.html"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 5500,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "高校生以下",
+          "amount": 1000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "友の会会員は一般",
+          "amount": 5000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "高校生以下",
+          "amount": 800,
+          "priceTiming": "unknown"
+        }
+      ],
+      "rawData": {
+        "entryText": "カブキカフェナゴヤ座『超・極上ナゴヤカブキ SAIYU TAISEN』 — 1/9 13:00／18:00、1/10 13:00／18:00、1/11 11:30／16:30、アマノ芸術創造センター名古屋（東区）。一般5,500円、高校生以下1,000円（友の会会員は一般5,000円・高校生以下800円）。日時指定・全自由席。未就学児入場不可。",
+        "dateText": "1月9日（土）〜11日（月・祝）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1206-02",
+        "sourceType": "情報元"
+      }
+    },
+    {
+      "externalId": "muse-270050",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-06",
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.bunka758.or.jp/event/geijutsusouzou/details/2_1.html",
+          "observedAt": "2026-12-06"
+        }
+      ],
+      "period": {
+        "startDate": "2027-01-24",
+        "endDate": "2027-01-24"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "名古屋芸術大学 舞台芸術領域3期生",
+          "performanceName": "卒業公演『人形の家―ノーラ、あるいは亡霊たち―』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "人形の家―ノーラ、あるいは亡霊たち―",
+              "playwright": "鹿目由紀（劇団あおきりみかん）",
+              "director": "鹿目由紀（劇団あおきりみかん）"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "アマノ芸術創造センター名古屋 ホール",
+          "venueAddress": "愛知県名古屋市東区葵一丁目3番27号"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2027-01-24T13:00:00+09:00",
+              "notes": ""
+            }
+          ],
+          "runningTime": "約100分",
+          "doorsOpen": "開演45分前"
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "情報元",
+              "url": "https://www.bunka758.or.jp/event/geijutsusouzou/details/2_1.html"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 1500,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "U25",
+          "amount": 1000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "友の会会員・障がい者等",
+          "amount": 1000,
+          "priceTiming": "unknown"
+        }
+      ],
+      "rawData": {
+        "entryText": "名古屋芸術大学 舞台芸術領域3期生卒業公演『人形の家―ノーラ、あるいは亡霊たち―』 — 1/24 13:00、アマノ芸術創造センター名古屋 ホール（東区）。脚本・演出：鹿目由紀（劇団あおきりみかん）。全指定席 一般1,500円、U25 1,000円、友の会会員・障がい者等1,000円（当日は各＋500円）。未就学児入場不可。上演時間 約100分予定、開場は開演45分前（12:15）。イプセン『人形の家』の脚色。",
+        "dateText": "1月24日（日）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1206-04",
+        "sourceType": "情報元"
+      }
+    },
+    {
+      "externalId": "muse-270051",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-06",
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.bunka758.or.jp/event/headquarters/details/life_goes_on.html",
+          "observedAt": "2026-12-06"
+        }
+      ],
+      "period": {
+        "startDate": "2027-03-02",
+        "endDate": "2027-03-02"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "クアトロ・デコレ",
+          "performanceName": "Life Goes On －いのちの旅－",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "Life Goes On －いのちの旅－"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "千種文化小劇場",
+          "venueAddress": "愛知県名古屋市千種区千種三丁目6番10号"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2027-03-02T19:00:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "情報元",
+              "url": "https://www.bunka758.or.jp/event/headquarters/details/life_goes_on.html"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 2500,
+          "priceTiming": "unknown"
+        }
+      ],
+      "rawData": {
+        "entryText": "クアトロ・デコレ『Life Goes On －いのちの旅－』 — 3/2 19:00、千種文化小劇場（千種区）。全自由席 一般2,500円。",
+        "dateText": "3月2日（火）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1206-05",
+        "sourceType": "情報元"
       }
     }
   ]
