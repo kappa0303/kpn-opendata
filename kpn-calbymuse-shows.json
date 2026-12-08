@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-12-06T05:12:06+09:00",
+  "exportedAt": "2026-12-09T05:07:43+09:00",
   "catalogCounts": {
     "main": 89,
     "reference": 0,
@@ -4040,7 +4040,12 @@
         },
         "ticketInfo": {
           "prices": [],
-          "bookingUrls": []
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://forms.gle/qShLMVcgQgE46RmR7"
+            }
+          ]
         },
         "linksInfo": {
           "relatedLinks": [
@@ -4503,7 +4508,12 @@
         },
         "ticketInfo": {
           "prices": [],
-          "bookingUrls": [],
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://ikaduchi.corich.co/ikaduchishiwasu2026/shiwasu2026yoyaku"
+            }
+          ],
           "ticketNotes": "当日料金は各区分+500円"
         },
         "linksInfo": {
@@ -4588,7 +4598,8 @@
               "dateTime": "2026-12-13T14:00:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
           "prices": [
@@ -4646,7 +4657,7 @@
         }
       ],
       "rawData": {
-        "entryText": "劇団うりんこ『ある晴れた夏の朝』千秋楽公演 — 12/12 18:30、12/13 14:00、うりんこ劇場（名東区）。前売 一般3,000円／U-18 2,500円、サポーターズ 一般2,700円／U-18 2,250円（当日＋500円、全自由席）。",
+        "entryText": "劇団うりんこ『ある晴れた夏の朝』千秋楽公演 — 12/12 18:30、12/13 14:00、うりんこ劇場（名東区）。前売 一般3,000円／U-18 2,500円、サポーターズ 一般2,700円／U-18 2,250円（当日＋500円、全自由席）。6歳以上有料、未就学児不可。開場は開演30分前。",
         "dateText": "12月12日（土）〜13日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "tuiho-12-7",
@@ -4801,7 +4812,12 @@
               "doorPrice": 3500
             }
           ],
-          "bookingUrls": []
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://sasashimastudio.corich.co/curry/common"
+            }
+          ]
         },
         "linksInfo": {
           "relatedLinks": [
@@ -4977,11 +4993,17 @@
               "dateTime": "2026-12-20T17:00:00+09:00",
               "notes": "匠"
             }
-          ]
+          ],
+          "runningTime": "約2時間0分"
         },
         "ticketInfo": {
           "prices": [],
-          "bookingUrls": []
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://kimyo.corich.co/gangara-n/yoyaku?elu=008"
+            }
+          ]
         },
         "linksInfo": {
           "relatedLinks": [
@@ -5017,7 +5039,7 @@
         }
       ],
       "rawData": {
-        "entryText": "演劇組織KIMYO『ガンガラ』名古屋公演 — 12/17 19:00［匠］、12/18 14:00［匠］／19:00［翔］、12/19 14:00［翔］／19:00［翔］、12/20 12:00［匠］／17:00［匠］、愛知県芸術劇場 小ホール（東区）。作・演出：宮谷達也。一般A 6,000円、一般B 5,000円、U-22 3,000円、プレミアム11,000円。Wキャスト：佐藤匠［匠］／角田翔［翔］。各回のアフターイベント：ダンスショー（12/17・12/18夜）、ゲストトーク（12/18昼）、バーサス企画（12/19昼）、キャストトーク（12/19夜）、スピンオフシアター（12/20昼）、スペシャルパーティ（12/20夜）。",
+        "entryText": "演劇組織KIMYO『ガンガラ』名古屋公演 — 12/17 19:00［匠］、12/18 14:00［匠］／19:00［翔］、12/19 14:00［翔］／19:00［翔］、12/20 12:00［匠］／17:00［匠］、愛知県芸術劇場 小ホール（東区）。作・演出：宮谷達也。一般A 6,000円、一般B 5,000円、U-22 3,000円、プレミアム11,000円。Wキャスト：佐藤匠［匠］／角田翔［翔］。各回のアフターイベント：ダンスショー（12/17・12/18夜）、ゲストトーク（12/18昼）、バーサス企画（12/19昼）、キャストトーク（12/19夜）、スピンオフシアター（12/20昼）、スペシャルパーティ（12/20夜）。上演時間 約2時間0分（休憩なし）。当日券は前売と同額、支払は当日精算のみ。",
         "dateText": "12月17日（木）〜20日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "aichi-12-16",
@@ -5868,7 +5890,7 @@
       "verificationStatus": "verified",
       "sources": [
         {
-          "url": "https://www.urinko.jp/pg6041354.html",
+          "url": "https://urinko.jp/schedule.html",
           "observedAt": "2026-11-13"
         }
       ],
@@ -5908,30 +5930,67 @@
           ]
         },
         "ticketInfo": {
-          "prices": [],
-          "bookingUrls": []
+          "prices": [
+            {
+              "type": "一般",
+              "advancePrice": 3000,
+              "doorPrice": null
+            },
+            {
+              "type": "U-15",
+              "advancePrice": 2500,
+              "doorPrice": null
+            },
+            {
+              "type": "サポーターズ一般",
+              "advancePrice": 2700,
+              "doorPrice": null
+            },
+            {
+              "type": "おやこ券",
+              "advancePrice": 5000,
+              "doorPrice": null
+            }
+          ],
+          "bookingUrls": [],
+          "ticketNotes": "当日料金は各区分+500円"
         },
         "linksInfo": {
           "relatedLinks": [],
           "officialX": "https://x.com/urinkojp",
-          "officialHp": "https://www.urinko.jp/pg6041354.html"
+          "officialHp": "https://urinko.jp/schedule.html"
         },
         "miscInfo": {}
       },
       "rawPrices": [
         {
           "type": "一般",
-          "amount": 2800,
-          "priceTiming": "unknown"
+          "amount": 3000,
+          "priceTiming": "advance"
         },
         {
           "type": "U-15",
-          "amount": 2300,
-          "priceTiming": "unknown"
+          "amount": 2500,
+          "priceTiming": "advance"
+        },
+        {
+          "type": "サポーターズ一般",
+          "amount": 2700,
+          "priceTiming": "advance"
+        },
+        {
+          "type": "U-15",
+          "amount": 2250,
+          "priceTiming": "advance"
+        },
+        {
+          "type": "おやこ券",
+          "amount": 5000,
+          "priceTiming": "advance"
         }
       ],
       "rawData": {
-        "entryText": "劇団うりんこ『わたしとわたし、ぼくとぼく』千秋楽公演 — 12/27 14:00、12/28 10:30／14:00、うりんこ劇場。一般2,800円、U-15 2,300円。",
+        "entryText": "劇団うりんこ『わたしとわたし、ぼくとぼく』千秋楽公演 — 12/27 14:00（ちびっこステージ）、12/28 10:30／14:00、うりんこ劇場。前売 一般3,000円、U-15 2,500円（当日＋500円）、サポーターズ 一般2,700円、U-15 2,250円、おやこ券5,000円（前売のみ）。小学生以上有料、未就学児不可（ちびっこステージを除く）。",
         "dateText": "12月27日（日）〜28日（月）",
         "region": "愛知県名古屋市",
         "catalogId": "tuiho-12-11",
@@ -6022,7 +6081,12 @@
         },
         "ticketInfo": {
           "prices": [],
-          "bookingUrls": []
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://kouhakugekigassen.corich.co/kouhakugekigassen/reserve"
+            }
+          ]
         },
         "linksInfo": {
           "relatedLinks": [],
@@ -7380,7 +7444,8 @@
               "dateTime": "2026-12-13T15:00:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
           "prices": [],
@@ -7410,7 +7475,7 @@
         }
       ],
       "rawData": {
-        "entryText": "劇団ゆきやなぎ『まちかど演劇企画』 — 12/12（土）15:00／19:00、12/13（日）11:30／15:00、彳亍（てきちょく）（中村区・那古野）。「気軽に演劇ができる・観られる」がコンセプトの企画。各回の上演作は、12/12 15:00『カワ廻る』、12/12 19:00『青鬼の褌を洗う女』、12/13 11:30『青鬼の褌を洗う女』、12/13 15:00『かみあそび』。『青鬼の褌を洗う女』は12/12 19:00が千恵ver.、12/13 11:30がふくねver.（ver.の区別は団体の投稿文に基づく）。料金1,000円。",
+        "entryText": "劇団ゆきやなぎ『まちかど演劇企画』 — 12/12（土）15:00／19:00、12/13（日）11:30／15:00、彳亍（てきちょく）（中村区・那古野）。「気軽に演劇ができる・観られる」がコンセプトの企画。各回の上演作は、12/12 15:00『カワ廻る』、12/12 19:00『青鬼の褌を洗う女』、12/13 11:30『青鬼の褌を洗う女』、12/13 15:00『かみあそび』。『青鬼の褌を洗う女』は12/12 19:00が千恵ver.、12/13 11:30がふくねver.（ver.の区別は団体の投稿文に基づく）。料金1,000円。開場は開演30分前、19:00回のみ60分前。",
         "dateText": "12月12日（土）・13日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "wk1123-03",
