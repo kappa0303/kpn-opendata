@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-12-10T14:22:54+09:00",
+  "exportedAt": "2026-12-10T23:35:57+09:00",
   "catalogCounts": {
     "main": 89,
     "reference": 0,
@@ -18,7 +18,7 @@
       "sources": [
         {
           "url": "https://natalie.mu/stage/news/697254",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -98,7 +98,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfpWIm-mG1H/",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -194,7 +194,7 @@
       "sources": [
         {
           "url": "https://nagoyamidori.japanese-dialects.com/8910.html",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -280,7 +280,7 @@
       "sources": [
         {
           "url": "https://www.chunichi.co.jp/article/1335077",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -357,7 +357,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfqOiHhE7Vf/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -416,7 +416,8 @@
               "dateTime": "2026-11-15T17:00:00+09:00",
               "notes": "審判"
             }
-          ]
+          ],
+          "scheduleDetails": "日程補足：11/14 15:00 仮面夫婦の鑑／11/14 19:00 仮面夫婦の鑑／11/15 11:00 仮面夫婦の鑑／11/15 15:00 仮面夫婦の鑑"
         },
         "ticketInfo": {
           "prices": [
@@ -472,7 +473,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfooIX9k-0p/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -542,7 +543,7 @@
       "sources": [
         {
           "url": "https://blog.livedoor.jp/muneco_mania/archives/55197288.html",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -638,7 +639,7 @@
       "sources": [
         {
           "url": "https://www.lastradacompany.net/schedule",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -702,7 +703,7 @@
       "sources": [
         {
           "url": "https://www.center-mie.or.jp/mpad/category/10",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -766,7 +767,7 @@
       "sources": [
         {
           "url": "https://stage.corich.jp/stage/496481",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -871,7 +872,7 @@
       "sources": [
         {
           "url": "https://sites.google.com/view/rebirth-musical/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -934,7 +935,7 @@
       "sources": [
         {
           "url": "https://www.center-mie.or.jp/mpad/category/10",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -998,7 +999,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfTBMVKTL8m/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1101,7 +1102,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeEPPi-FQp-/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1221,7 +1222,7 @@
       "sources": [
         {
           "url": "https://www.center-mie.or.jp/mpad/category/10",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1285,7 +1286,7 @@
       "sources": [
         {
           "url": "https://haikyobungeibu.jimdofree.com/next/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1395,7 +1396,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfSLu4ryzEe/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1469,7 +1470,7 @@
       "sources": [
         {
           "url": "https://www.center-mie.or.jp/mpad/category/10",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1548,7 +1549,7 @@
       "sources": [
         {
           "url": "https://teket.jp/19020/73510",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1632,7 +1633,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfPmaulD7IH/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1725,7 +1726,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/De64oUOGHZB/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1797,7 +1798,7 @@
       "sources": [
         {
           "url": "https://www.city.toyota.aichi.jp/kosodategakko/seishonen/1073330/1027171/1077936/1080826.html",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1868,7 +1869,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/Dc_D7rgz2J3/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -1997,7 +1998,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/De1Zw6jo9EZ/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2099,7 +2100,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/De-5_v0D1Rd/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2203,7 +2204,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfUYSdbkn8n/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2311,7 +2312,7 @@
       "sources": [
         {
           "url": "https://www.facebook.com/gekidan.nagoya/posts/pfbid0SzXXPT2cVKmx6NibmUKHiSH1LWX5HsHeG42AxLiiY9CMcBjHayz6GDVnQY8ncghwl",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2404,7 +2405,7 @@
       "sources": [
         {
           "url": "https://natalie.mu/stage/news/697921",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2485,7 +2486,7 @@
       "sources": [
         {
           "url": "https://prtimes.jp/main/html/rd/p/000000759.000036704.html",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2568,7 +2569,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfJrYnFIyjD/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2644,7 +2645,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeJQ3SsE0lu/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2720,7 +2721,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DebkWVcn3Xg/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2792,7 +2793,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DcqCoJFE3UD/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -2890,7 +2891,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/facility/act/files/pdf/49c4cf30d5c0e3cf1860dfb5c8e7a8c0c538e523.pdf",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3003,7 +3004,7 @@
       "sources": [
         {
           "url": "https://teket.jp/15381/76729",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3097,7 +3098,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/Dd833pXEwWf/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3186,7 +3187,7 @@
       "sources": [
         {
           "url": "https://news.livedoor.com/article/detail/32738195/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3278,7 +3279,7 @@
       "sources": [
         {
           "url": "https://www-stage.aac.pref.aichi.jp/event/detail/20261205advance.html",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3359,7 +3360,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeOeJilH3DL/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3443,7 +3444,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/facility/showa/files/pdf/787634278abee9019ce21a463ad6b078728e46ef.pdf",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3533,7 +3534,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfMzwNnmJxT/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3632,7 +3633,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DelqL_9NmGg/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3718,7 +3719,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/Dd8s4JLk3ju/",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3800,7 +3801,7 @@
       "sources": [
         {
           "url": "https://banzai-ichiza.com/?p=2019",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -3884,7 +3885,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeonH6nAS2T/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4005,7 +4006,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DelqTuwE2Gk/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4092,7 +4093,7 @@
       "sources": [
         {
           "url": "https://www.facebook.com/tomorin828/posts/pfbid02ebb5aWCaSYtHGZaGUEFZkkiPLyXnJGE9ukVCca2C1tmqmATo3UDtwvukSygfmqebl",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4177,7 +4178,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfAAw2BEwd-/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4267,7 +4268,7 @@
       "sources": [
         {
           "url": "https://workshop360nagoya.wixsite.com/home/utsuroza-11",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4374,7 +4375,7 @@
       "sources": [
         {
           "url": "https://l-tike.com/order/?gLcode=34705",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4468,7 +4469,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeRI0CumEFW/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4572,7 +4573,7 @@
       "sources": [
         {
           "url": "https://urinko.jp/schedule.html",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4679,7 +4680,7 @@
       "sources": [
         {
           "url": "https://www.bungakuza.com/mitsumame/index.html",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4755,7 +4756,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfO8eIFE1fi/",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4864,7 +4865,7 @@
       "sources": [
         {
           "url": "https://bunkanoie.jp/archives/9000",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -4945,7 +4946,7 @@
       "sources": [
         {
           "url": "https://prtimes.jp/main/html/rd/p/000004334.000011710.html",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5061,7 +5062,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/facility/higashi/files/pdf/39d0aba5abdfdb2f049adc5495ffd5e83b84c004.pdf",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5116,17 +5117,17 @@
             {
               "type": "一般",
               "advancePrice": 3800,
-              "doorPrice": null
+              "doorPrice": 4000
             },
             {
               "type": "U22",
               "advancePrice": 2200,
-              "doorPrice": null
+              "doorPrice": 2400
             },
             {
               "type": "高校生以下",
               "advancePrice": 1000,
-              "doorPrice": null
+              "doorPrice": 1200
             }
           ],
           "bookingUrls": [
@@ -5166,17 +5167,17 @@
         {
           "type": "一般",
           "amount": 4000,
-          "priceTiming": "unknown"
+          "priceTiming": "door"
         },
         {
           "type": "U22",
           "amount": 2400,
-          "priceTiming": "unknown"
+          "priceTiming": "door"
         },
         {
           "type": "高校生以下",
           "amount": 1200,
-          "priceTiming": "unknown"
+          "priceTiming": "door"
         }
       ],
       "rawData": {
@@ -5196,7 +5197,7 @@
       "sources": [
         {
           "url": "https://x.com/aokirimikan/status/2118869913536532895",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5323,7 +5324,7 @@
       "sources": [
         {
           "url": "https://lp.p.pia.jp/article/news/512880/index.html",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5425,7 +5426,7 @@
       "sources": [
         {
           "url": "https://yonbun.com/event/5102/",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5510,7 +5511,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/facility/nakamura/files/pdf/akaitori12_compressed.pdf",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5581,7 +5582,7 @@
       "sources": [
         {
           "url": "https://soejimaikon.wixsite.com/mu-fu-ron/公演・イベント情報",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5729,7 +5730,7 @@
       "sources": [
         {
           "url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005353/1031076/1031173/1031172.html",
-          "observedAt": "2026-11-17"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5829,7 +5830,7 @@
       "sources": [
         {
           "url": "https://busho-tai-blog.jp/wordpress/?p=31254",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -5898,7 +5899,7 @@
       "sources": [
         {
           "url": "https://urinko.jp/schedule.html",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6013,7 +6014,7 @@
       "sources": [
         {
           "url": "https://gekigassen2026.jimdofree.com",
-          "observedAt": "2026-11-13"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6131,7 +6132,7 @@
       "sources": [
         {
           "url": "https://natalie.mu/stage/news/695535",
-          "observedAt": "2026-11-18"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6209,7 +6210,7 @@
       "sources": [
         {
           "url": "https://urinko.jp/schedule.html",
-          "observedAt": "2026-11-18"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6295,7 +6296,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/headquarters/details/post_493.html",
-          "observedAt": "2026-11-19"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6388,7 +6389,7 @@
       "sources": [
         {
           "url": "https://akebonoza.net/270129play.html",
-          "observedAt": "2026-11-19"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6488,7 +6489,7 @@
       "sources": [
         {
           "url": "https://note.com/hot_clover1535/n/n78514627b8d7",
-          "observedAt": "2026-11-19"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6546,7 +6547,7 @@
       "sources": [
         {
           "url": "https://yonbun.com/event/5677/",
-          "observedAt": "2026-11-19"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6621,7 +6622,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/about/archive/sougou/",
-          "observedAt": "2026-11-19"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6722,7 +6723,7 @@
       "sources": [
         {
           "url": "https://orangesta.wixsite.com/index",
-          "observedAt": "2026-11-19"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6777,7 +6778,7 @@
       "sources": [
         {
           "url": "https://www.hi-seco.com/",
-          "observedAt": "2026-11-19"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6825,7 +6826,7 @@
       "sources": [
         {
           "url": "https://sun-music.jp/ntp/",
-          "observedAt": "2026-11-19"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6877,7 +6878,7 @@
       "sources": [
         {
           "url": "https://akebonoza.net/20270116play.html",
-          "observedAt": "2026-11-22"
+          "observedAt": null
         }
       ],
       "period": {
@@ -6963,7 +6964,7 @@
       "sources": [
         {
           "url": "https://meniconart.or.jp/aoi_info/lineup2026/",
-          "observedAt": "2026-11-22"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7020,7 +7021,7 @@
       "sources": [
         {
           "url": "https://www.asahi.com/articles/ASVCN46Q2VCNOIPE00DM.html?iref=ogimage_rek",
-          "observedAt": "2026-11-22"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7139,7 +7140,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/Df_U0sbEbaC/",
-          "observedAt": "2026-11-22"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7241,7 +7242,7 @@
       "sources": [
         {
           "url": "https://cul-toyota.or.jp/shimin_bunka/wp-content/uploads/2026/10/EventR8.11_4.pdf",
-          "observedAt": "2026-11-23"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7319,7 +7320,7 @@
       "sources": [
         {
           "url": "https://www.gekidanhaguruma.com/",
-          "observedAt": "2026-11-23"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7412,7 +7413,7 @@
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeHJ9t1kjfo/",
-          "observedAt": "2026-11-23"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7499,7 +7500,7 @@
       "sources": [
         {
           "url": "https://noborigoi.corich.co/SUKIYAKI/common",
-          "observedAt": "2026-11-23"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7668,7 +7669,7 @@
       "sources": [
         {
           "url": "https://x.com/Shinema24",
-          "observedAt": "2026-11-25"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7794,7 +7795,7 @@
       "sources": [
         {
           "url": "https://twitcasting.tv/c:3eicho_live/shopcart/464506",
-          "observedAt": "2026-11-30"
+          "observedAt": null
         }
       ],
       "period": {
@@ -7880,6 +7881,11 @@
           "type": "一般",
           "amount": 4000,
           "priceTiming": "door"
+        },
+        {
+          "type": "配信チケット",
+          "amount": 3500,
+          "priceTiming": "unknown"
         }
       ],
       "rawData": {
@@ -7899,7 +7905,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/headquarters/details/_saiyu_taisen.html",
-          "observedAt": "2026-12-06"
+          "observedAt": null
         }
       ],
       "period": {
@@ -8002,7 +8008,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/geijutsusouzou/details/2_1.html",
-          "observedAt": "2026-12-06"
+          "observedAt": null
         }
       ],
       "period": {
@@ -8084,7 +8090,7 @@
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/headquarters/details/life_goes_on.html",
-          "observedAt": "2026-12-06"
+          "observedAt": null
         }
       ],
       "period": {
