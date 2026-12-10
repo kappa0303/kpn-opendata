@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-12-09T16:51:41+09:00",
+  "exportedAt": "2026-12-10T14:22:54+09:00",
   "catalogCounts": {
     "main": 89,
     "reference": 0,
@@ -94,7 +94,7 @@
       "kpnShowId": "55800396-b983-421d-9be9-2b38fb55b469",
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfpWIm-mG1H/",
@@ -190,7 +190,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://nagoyamidori.japanese-dialects.com/8910.html",
@@ -276,7 +276,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.chunichi.co.jp/article/1335077",
@@ -353,7 +353,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfqOiHhE7Vf/",
@@ -468,7 +468,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfooIX9k-0p/",
@@ -538,7 +538,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://blog.livedoor.jp/muneco_mania/archives/55197288.html",
@@ -634,7 +634,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.lastradacompany.net/schedule",
@@ -867,7 +867,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://sites.google.com/view/rebirth-musical/",
@@ -930,7 +930,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.center-mie.or.jp/mpad/category/10",
@@ -994,7 +994,7 @@
       "kpnShowId": "708324d2-304c-4d34-a891-c1d1a0f33c47",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfTBMVKTL8m/",
@@ -1097,7 +1097,7 @@
       "kpnShowId": "50f8c65b-8cb1-4a2e-8f0e-ee332dcec441",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeEPPi-FQp-/",
@@ -1217,7 +1217,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.center-mie.or.jp/mpad/category/10",
@@ -1281,7 +1281,7 @@
       "kpnShowId": "cb2f93f0-f761-4454-9d47-24013b1db86d",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://haikyobungeibu.jimdofree.com/next/",
@@ -1391,7 +1391,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfSLu4ryzEe/",
@@ -1465,7 +1465,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.center-mie.or.jp/mpad/category/10",
@@ -1506,7 +1506,8 @@
               "notes": ""
             }
           ],
-          "runningTime": "約3時間"
+          "runningTime": "約3時間",
+          "doorsOpen": "18:00"
         },
         "ticketInfo": {
           "prices": [],
@@ -1543,7 +1544,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://teket.jp/19020/73510",
@@ -1627,7 +1628,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfPmaulD7IH/",
@@ -1720,7 +1721,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/De64oUOGHZB/",
@@ -1792,7 +1793,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.city.toyota.aichi.jp/kosodategakko/seishonen/1073330/1027171/1077936/1080826.html",
@@ -1863,7 +1864,7 @@
       "kpnShowId": "823219eb-07f3-4e76-a9e7-ccf7b04c2436",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/Dc_D7rgz2J3/",
@@ -1992,7 +1993,7 @@
       "kpnShowId": "27f72a13-7861-44fd-9d50-898c8139f047",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/De1Zw6jo9EZ/",
@@ -2094,7 +2095,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/De-5_v0D1Rd/",
@@ -2198,7 +2199,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfUYSdbkn8n/",
@@ -2306,7 +2307,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.facebook.com/gekidan.nagoya/posts/pfbid0SzXXPT2cVKmx6NibmUKHiSH1LWX5HsHeG42AxLiiY9CMcBjHayz6GDVnQY8ncghwl",
@@ -2399,7 +2400,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://natalie.mu/stage/news/697921",
@@ -2480,7 +2481,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://prtimes.jp/main/html/rd/p/000000759.000036704.html",
@@ -2563,7 +2564,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfJrYnFIyjD/",
@@ -2639,7 +2640,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeJQ3SsE0lu/",
@@ -2715,7 +2716,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DebkWVcn3Xg/",
@@ -2787,7 +2788,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DcqCoJFE3UD/",
@@ -2998,7 +2999,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://teket.jp/15381/76729",
@@ -3092,7 +3093,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/Dd833pXEwWf/",
@@ -3181,7 +3182,7 @@
       "kpnShowId": "c51487c5-846d-4404-acaf-4c8b274cb996",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://news.livedoor.com/article/detail/32738195/",
@@ -3273,7 +3274,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www-stage.aac.pref.aichi.jp/event/detail/20261205advance.html",
@@ -3354,7 +3355,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeOeJilH3DL/",
@@ -3438,7 +3439,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/facility/showa/files/pdf/787634278abee9019ce21a463ad6b078728e46ef.pdf",
@@ -3528,7 +3529,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfMzwNnmJxT/",
@@ -3627,7 +3628,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DelqL_9NmGg/",
@@ -3713,7 +3714,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/Dd8s4JLk3ju/",
@@ -3795,7 +3796,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://banzai-ichiza.com/?p=2019",
@@ -4000,7 +4001,7 @@
       "kpnShowId": "89e1efe0-d519-4e7c-881a-bea29bf4057b",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DelqTuwE2Gk/",
@@ -4087,7 +4088,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.facebook.com/tomorin828/posts/pfbid02ebb5aWCaSYtHGZaGUEFZkkiPLyXnJGE9ukVCca2C1tmqmATo3UDtwvukSygfmqebl",
@@ -4172,7 +4173,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfAAw2BEwd-/",
@@ -4262,7 +4263,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://workshop360nagoya.wixsite.com/home/utsuroza-11",
@@ -4369,7 +4370,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://l-tike.com/order/?gLcode=34705",
@@ -4463,7 +4464,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeRI0CumEFW/",
@@ -4567,7 +4568,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://urinko.jp/schedule.html",
@@ -4674,7 +4675,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bungakuza.com/mitsumame/index.html",
@@ -4750,7 +4751,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfO8eIFE1fi/",
@@ -4859,7 +4860,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://bunkanoie.jp/archives/9000",
@@ -4940,7 +4941,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://prtimes.jp/main/html/rd/p/000004334.000011710.html",
@@ -5056,7 +5057,7 @@
       "kpnShowId": "6a1855c5-3e32-4c61-9bf6-4cec56fa34a7",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/facility/higashi/files/pdf/39d0aba5abdfdb2f049adc5495ffd5e83b84c004.pdf",
@@ -5318,7 +5319,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://lp.p.pia.jp/article/news/512880/index.html",
@@ -5420,7 +5421,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://yonbun.com/event/5102/",
@@ -5463,7 +5464,8 @@
               "notes": ""
             }
           ],
-          "runningTime": "約60分"
+          "runningTime": "約60分",
+          "doorsOpen": "開演20分前"
         },
         "ticketInfo": {
           "prices": [],
@@ -5504,7 +5506,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/facility/nakamura/files/pdf/akaitori12_compressed.pdf",
@@ -5575,7 +5577,7 @@
       "kpnShowId": "6156efd0-c6c7-4069-a5f2-1338f2521d23",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://soejimaikon.wixsite.com/mu-fu-ron/公演・イベント情報",
@@ -5723,7 +5725,7 @@
       "kpnShowId": "46f89e5f-4934-4875-9035-bac42f9833c6",
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005353/1031076/1031173/1031172.html",
@@ -5823,7 +5825,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://busho-tai-blog.jp/wordpress/?p=31254",
@@ -5892,7 +5894,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://urinko.jp/schedule.html",
@@ -6007,7 +6009,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://gekigassen2026.jimdofree.com",
@@ -6125,7 +6127,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-18",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://natalie.mu/stage/news/695535",
@@ -6203,7 +6205,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-18",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://urinko.jp/schedule.html",
@@ -6289,7 +6291,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-19",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/headquarters/details/post_493.html",
@@ -6382,7 +6384,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-19",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://akebonoza.net/270129play.html",
@@ -6540,7 +6542,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-19",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://yonbun.com/event/5677/",
@@ -6577,7 +6579,8 @@
               "dateTime": "2027-02-14T14:00:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "doorsOpen": "13:30"
         },
         "ticketInfo": {
           "prices": [],
@@ -6614,7 +6617,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-19",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/about/archive/sougou/",
@@ -6870,7 +6873,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-22",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://akebonoza.net/20270116play.html",
@@ -7405,7 +7408,7 @@
       "kpnShowId": "2e1d6ba8-b485-4961-abfb-bbe4623b703e",
       "catalogCategory": "main",
       "collectedAt": "2026-11-23",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeHJ9t1kjfo/",
@@ -7492,7 +7495,7 @@
       "kpnShowId": "ea343be3-be8f-4fd6-b5ba-0b5ad9a70ca4",
       "catalogCategory": "main",
       "collectedAt": "2026-11-23",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://noborigoi.corich.co/SUKIYAKI/common",
@@ -7844,7 +7847,8 @@
               "dateTime": "2026-12-08T14:00:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
           "prices": [
@@ -7891,7 +7895,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-12-06",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/headquarters/details/_saiyu_taisen.html",
@@ -7994,7 +7998,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-12-06",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/geijutsusouzou/details/2_1.html",
@@ -8076,7 +8080,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-12-06",
-      "verificationStatus": "verified",
+      "verificationStatus": "unverified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/headquarters/details/life_goes_on.html",
