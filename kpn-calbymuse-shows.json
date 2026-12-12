@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-12-10T23:35:57+09:00",
+  "exportedAt": "2026-12-13T05:16:01+09:00",
   "catalogCounts": {
-    "main": 89,
+    "main": 93,
     "reference": 0,
     "needs_review": 0,
-    "total": 89
+    "total": 93
   },
   "items": [
     {
@@ -4264,7 +4264,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://workshop360nagoya.wixsite.com/home/utsuroza-11",
@@ -4306,7 +4306,7 @@
               "notes": ""
             }
           ],
-          "runningTime": "80分",
+          "runningTime": "85分",
           "doorsOpen": "20分前"
         },
         "ticketInfo": {
@@ -4359,7 +4359,7 @@
         }
       ],
       "rawData": {
-        "entryText": "シニア演劇倶楽部うつろ座 第11回公演『ネヴァダの月』 — 12/12（土）15:00、12/13（日）11:00／15:30、G/pit（名古屋市中区栄1-23-30 中京ビル1F）。作：菊永洋一郎／脚色・演出：小熊ヒデジ。一般 前売2,800円、当日3,000円、U-25 前売2,000円、U-25 当日2,200円、高校生以下1,000円。上演時間80分程度。受付は開演30分前、開場は20分前。",
+        "entryText": "シニア演劇倶楽部うつろ座 第11回公演『ネヴァダの月』 — 12/12（土）15:00、12/13（日）11:00／15:30、G/pit（名古屋市中区栄1-23-30 中京ビル1F）。作：菊永洋一郎／脚色・演出：小熊ヒデジ。一般 前売2,800円、当日3,000円、U-25 前売2,000円、U-25 当日2,200円、高校生以下1,000円。上演時間85分程度。受付は開演30分前、開場は20分前。",
         "dateText": "12月12日（土）〜13日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "aichi-12-12",
@@ -4371,11 +4371,15 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://l-tike.com/order/?gLcode=34705",
           "observedAt": null
+        },
+        {
+          "url": "https://yasashiigekidan.wixsite.com/official/detarame",
+          "observedAt": "2026-12-13"
         }
       ],
       "period": {
@@ -4453,7 +4457,7 @@
         }
       ],
       "rawData": {
-        "entryText": "優しい劇団 八周年記念本公演『データラメッチを抱きしめる』名古屋公演 — 12/12 19:00、12/13 14:00／19:00、シアターココ（千種区・池下）。脚本・演出：尾﨑優人。一般3,000円、U-22 2,000円、高校生以下1,000円。千賀百子は体調不良のため12/13（日）19:00のみ出演。12/12（土）19:00と12/13（日）14:00は小野寺マリーが代役。払い戻し対応あり。スペシャルゲスト：12/12 19:00 好姫、12/13 14:00 熊野晋也、12/13 19:00 小野寺マリー。",
+        "entryText": "優しい劇団 八周年記念本公演『データラメッチを抱きしめる』名古屋公演 — 12/12 19:00、12/13 14:00／19:00、シアターココ（千種区・池下）。脚本・演出：尾﨑優人。一般3,000円、U-22 2,000円、高校生以下1,000円。千賀百子は体調不良のため12/13（日）19:00のみ出演。12/12（土）19:00と12/13（日）14:00は小野寺マリーが代役。払い戻し対応あり。スペシャルゲスト：12/12 19:00 好姫、12/13 14:00 熊野晋也、12/13 19:00 小野寺マリー。上演時間100分前後。",
         "dateText": "12月12日（土）〜13日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "aichi-12-13",
@@ -4465,11 +4469,15 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeRI0CumEFW/",
           "observedAt": null
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg1IH6BgETF/",
+          "observedAt": "2026-12-13"
         }
       ],
       "period": {
@@ -4511,7 +4519,9 @@
               "dateTime": "2026-12-13T16:00:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "runningTime": "約80分",
+          "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
           "prices": [],
@@ -4557,7 +4567,7 @@
         }
       ],
       "rawData": {
-        "entryText": "中京大学演劇部 劇団いかづち 60周年12月公演『拝啓、遠い星からきたあなたへ』 — 12/12 13:00／18:00、12/13 11:00／16:00、七ツ寺共同スタジオ。脚本・演出：西田愛。一般1,500円、U22 1,000円、U18 500円、当日＋500円、中京大学生一律500円。",
+        "entryText": "中京大学演劇部 劇団いかづち 60周年12月公演『拝啓、遠い星からきたあなたへ』 — 12/12 13:00／18:00、12/13 11:00／16:00、七ツ寺共同スタジオ。脚本・演出：西田愛。一般1,500円、U22 1,000円、U18 500円、当日＋500円、中京大学生一律500円。上演時間約80分・休憩なし。開場は開演30分前。支払いは現金のみ。一般以外は学生証・年齢確認書類が必要。",
         "dateText": "12月12日（土）〜13日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "tuiho-12-6",
@@ -4752,11 +4762,15 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfO8eIFE1fi/",
           "observedAt": null
+        },
+        {
+          "url": "https://sasashimastudio.wixsite.com/2022",
+          "observedAt": "2026-12-13"
         }
       ],
       "period": {
@@ -4861,7 +4875,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://bunkanoie.jp/archives/9000",
@@ -4894,6 +4908,7 @@
               "notes": ""
             }
           ],
+          "runningTime": "約55分",
           "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
@@ -4930,7 +4945,7 @@
         }
       ],
       "rawData": {
-        "entryText": "劇団サカナデ『この音はどこまで』再演 — 12/17 19:00、長久手市文化の家 風のホール（長久手市）。一般2,000円、フレンズ会員1,800円、22歳以下1,000円、中学生以下無料（前売・当日同額）。開場は開演30分前（18:30）。",
+        "entryText": "劇団サカナデ『この音はどこまで』再演 — 12/17 19:00、長久手市文化の家 風のホール（長久手市）。一般2,000円、フレンズ会員1,800円、22歳以下1,000円、中学生以下無料（前売・当日同額）。開場は開演30分前（18:30）。上演時間約55分（予定）。出演者変更：水野優斗（劇団わに社）が体調不良のため降板し、安元勇人（ハコトバコ）が代わって出演（2026年12月9日付お知らせ）。",
         "dateText": "12月17日（木）",
         "region": "愛知県長久手市",
         "catalogId": "aichi-12-15",
@@ -5058,11 +5073,15 @@
       "kpnShowId": "6a1855c5-3e32-4c61-9bf6-4cec56fa34a7",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/facility/higashi/files/pdf/39d0aba5abdfdb2f049adc5495ffd5e83b84c004.pdf",
           "observedAt": null
+        },
+        {
+          "url": "https://www.instagram.com/p/DgyzN0yTSPK/",
+          "observedAt": "2026-12-13"
         }
       ],
       "period": {
@@ -5193,11 +5212,15 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "partially_verified",
       "sources": [
         {
           "url": "https://x.com/aokirimikan/status/2118869913536532895",
           "observedAt": null
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg2KkwcFApe/",
+          "observedAt": "2026-12-13"
         }
       ],
       "period": {
@@ -5422,7 +5445,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://yonbun.com/event/5102/",
@@ -5726,7 +5749,7 @@
       "kpnShowId": "46f89e5f-4934-4875-9035-bac42f9833c6",
       "catalogCategory": "main",
       "collectedAt": "2026-11-17",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005353/1031076/1031173/1031172.html",
@@ -5895,7 +5918,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://urinko.jp/schedule.html",
@@ -6010,7 +6033,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://gekigassen2026.jimdofree.com",
@@ -7136,7 +7159,7 @@
       "kpnShowId": "94018f8f-1035-49fe-ac15-9bc65dd538a2",
       "catalogCategory": "main",
       "collectedAt": "2026-11-22",
-      "verificationStatus": "unverified",
+      "verificationStatus": "partially_verified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/Df_U0sbEbaC/",
@@ -7409,11 +7432,15 @@
       "kpnShowId": "2e1d6ba8-b485-4961-abfb-bbe4623b703e",
       "catalogCategory": "main",
       "collectedAt": "2026-11-23",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DeHJ9t1kjfo/",
           "observedAt": null
+        },
+        {
+          "url": "https://www.instagram.com/p/Dgl1dC3kWD8/",
+          "observedAt": "2026-12-13"
         }
       ],
       "period": {
@@ -7454,6 +7481,7 @@
               "notes": ""
             }
           ],
+          "runningTime": "約30分",
           "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
@@ -7484,7 +7512,7 @@
         }
       ],
       "rawData": {
-        "entryText": "劇団ゆきやなぎ『まちかど演劇企画』 — 12/12（土）15:00／19:00、12/13（日）11:30／15:00、彳亍（てきちょく）（中村区・那古野）。「気軽に演劇ができる・観られる」がコンセプトの企画。各回の上演作は、12/12 15:00『カワ廻る』、12/12 19:00『青鬼の褌を洗う女』、12/13 11:30『青鬼の褌を洗う女』、12/13 15:00『かみあそび』。『青鬼の褌を洗う女』は12/12 19:00が千恵ver.、12/13 11:30がふくねver.（ver.の区別は団体の投稿文に基づく）。料金1,000円。開場は開演30分前、19:00回のみ60分前。",
+        "entryText": "劇団ゆきやなぎ『まちかど演劇企画』 — 12/12（土）15:00／19:00、12/13（日）11:30／15:00、彳亍（てきちょく）（中村区・那古野）。「気軽に演劇ができる・観られる」がコンセプトの企画。各回の上演作は、12/12 15:00『カワ廻る』、12/12 19:00『青鬼の褌を洗う女』、12/13 11:30『青鬼の褌を洗う女』、12/13 15:00『かみあそび』。『青鬼の褌を洗う女』は12/12 19:00が千恵ver.、12/13 11:30がふくねver.（ver.の区別は団体の投稿文に基づく）。料金1,000円（ワンドリンク込み）。各回約30分。開場は開演30分前、19:00回のみ60分前。",
         "dateText": "12月12日（土）・13日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "wk1123-03",
@@ -7496,11 +7524,15 @@
       "kpnShowId": "ea343be3-be8f-4fd6-b5ba-0b5ad9a70ca4",
       "catalogCategory": "main",
       "collectedAt": "2026-11-23",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://noborigoi.corich.co/SUKIYAKI/common",
           "observedAt": null
+        },
+        {
+          "url": "https://www.noborigoi.com/",
+          "observedAt": "2026-12-13"
         }
       ],
       "period": {
@@ -8147,6 +8179,311 @@
         "region": "愛知県名古屋市",
         "catalogId": "wk1206-05",
         "sourceType": "情報元"
+      }
+    },
+    {
+      "externalId": "muse-270056",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-13",
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://x.com/win_Five777/status/2130980963706642747",
+          "observedAt": "2026-12-13"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSepvayB8YFK9pRa9Kphvry3OVxO1KCLv86L-hR3KZ8vV5J1KQ/viewform",
+          "observedAt": "2026-12-13"
+        }
+      ],
+      "period": {
+        "startDate": "2027-02-26",
+        "endDate": "2027-02-28"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "劇団win‘5",
+          "performanceName": "第3回公演『馬鹿と熟女と大森正治』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "馬鹿と熟女と大森正治",
+              "playwright": "後藤徹也",
+              "director": "長谷太一",
+              "cast": "後藤徹也\n三角ダイゴ\nナカガワアツキ\n神谷ゆうき\n伊藤すみか\n村井清麻呂\n栗木己義\n陽波子\n瀧澤沙良"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "ナンジャーレ",
+          "venueAddress": "愛知県名古屋市中村区亀島2-26-5"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2027-02-26T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-27T13:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-27T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-28T11:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-28T16:00:00+09:00",
+              "notes": ""
+            }
+          ],
+          "runningTime": "約90分",
+          "doorsOpen": "開演30分前"
+        },
+        "ticketInfo": {
+          "prices": [
+            {
+              "type": "一般",
+              "advancePrice": 3000,
+              "doorPrice": 3500
+            }
+          ],
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSepvayB8YFK9pRa9Kphvry3OVxO1KCLv86L-hR3KZ8vV5J1KQ/viewform"
+            }
+          ]
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "X（手動提供）",
+              "url": "https://x.com/win_Five777/status/2130980963706642747"
+            }
+          ],
+          "officialX": "https://x.com/win_Five777"
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 3000,
+          "priceTiming": "advance"
+        },
+        {
+          "type": "一般",
+          "amount": 3500,
+          "priceTiming": "door"
+        }
+      ],
+      "rawData": {
+        "entryText": "劇団win‘5 第3回公演『馬鹿と熟女と大森正治』 — 2/26 18:00、2/27 13:00／18:00、2/28 11:00／16:00、ナンジャーレ（名古屋市中村区亀島2-26-5 キジビル4階）。脚本：後藤徹也、演出：長谷太一。出演：後藤徹也、三角ダイゴ、ナカガワアツキ、神谷ゆうき、伊藤すみか、村井清麻呂、栗木己義、陽波子、瀧澤沙良。前売3,000円、当日3,500円（当日精算・現金のみ）。受付・開場は開演30分前。上演時間約90分予定。2/26回は変態ダービー開催。",
+        "dateText": "2月26日（金）〜28日（日）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1213-01",
+        "sourceType": "X（手動提供）"
+      }
+    },
+    {
+      "externalId": "muse-270057",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-13",
+      "verificationStatus": "partially_verified",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Dd1V5Xdhv3m/",
+          "observedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgR_pV6lNEB/",
+          "observedAt": "2026-12-13"
+        }
+      ],
+      "period": {
+        "startDate": "2027-03-05",
+        "endDate": "2027-03-07"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "28卒企画",
+          "performanceName": "2丁目8番地 ふたば・ハイツ",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "2丁目8番地 ふたば・ハイツ"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "ナンジャーレ",
+          "venueAddress": "愛知県名古屋市中村区亀島2-26-5"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2027-03-05T19:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-03-06T11:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-03-06T15:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-03-06T19:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-03-07T11:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-03-07T15:00:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "Instagram",
+              "url": "https://www.instagram.com/p/Dd1V5Xdhv3m/"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [],
+      "rawData": {
+        "entryText": "28卒企画『2丁目8番地 ふたば・ハイツ』 — 3/5 19:00、3/6 11:00／15:00／19:00、3/7 11:00／15:00、ナンジャーレ（中村区・亀島）。料金は未確認。上演時間は未確認。",
+        "dateText": "3月5日（金）〜7日（日）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1213-02",
+        "sourceType": "Instagram"
+      }
+    },
+    {
+      "externalId": "muse-270058",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-13",
+      "verificationStatus": "partially_verified",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgkH3EsIwLA/",
+          "observedAt": "2026-12-13"
+        }
+      ],
+      "period": {
+        "startDate": "2027-03-05",
+        "endDate": "2027-03-07"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "愛知教育大学 演劇部 劇団把°夢",
+          "performanceName": "第141回卒業公演『多重夢のような』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "多重夢のような"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "ささしまスタジオ",
+          "venueAddress": "愛知県名古屋市中川区福住町8-11"
+        },
+        "scheduleInfo": {
+          "performances": [],
+          "scheduleDetails": "開演時刻は未確認のため個別日時は生成していない"
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "Instagram",
+              "url": "https://www.instagram.com/p/DgkH3EsIwLA/"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [],
+      "rawData": {
+        "entryText": "愛知教育大学 演劇部 劇団把°夢 第141回卒業公演『多重夢のような』 — 3/5〜7、ささしまスタジオ（中川区）。開演時刻・料金は未確認（詳細は続報）。",
+        "dateText": "3月5日（金）〜7日（日）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1213-03",
+        "sourceType": "Instagram"
+      }
+    },
+    {
+      "externalId": "muse-270059",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-13",
+      "verificationStatus": "unverified",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Dfj_EX8p8HS/",
+          "observedAt": "2026-12-13"
+        }
+      ],
+      "period": {
+        "startDate": "2027-04-02",
+        "endDate": "2027-04-04"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "実験劇団 Coat Rack",
+          "performanceName": "（作品名未発表）"
+        },
+        "venueInfo": {
+          "venue": "ささしまスタジオ",
+          "venueAddress": "愛知県名古屋市中川区福住町8-11"
+        },
+        "scheduleInfo": {
+          "performances": []
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "Instagram",
+              "url": "https://www.instagram.com/p/Dfj_EX8p8HS/"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [],
+      "rawData": {
+        "entryText": "実験劇団 Coat Rack（作品名未発表） — 4/2〜4、ささしまスタジオ（中川区）。作品名・開演時刻・料金は未発表。",
+        "dateText": "4月2日（金）〜4日（日）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1213-04",
+        "sourceType": "Instagram"
       }
     }
   ]
