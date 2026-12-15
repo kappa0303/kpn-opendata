@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-12-13T05:16:01+09:00",
+  "exportedAt": "2026-12-16T05:07:26+09:00",
   "catalogCounts": {
-    "main": 93,
+    "main": 96,
     "reference": 0,
     "needs_review": 0,
-    "total": 93
+    "total": 96
   },
   "items": [
     {
@@ -4174,7 +4174,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfAAw2BEwd-/",
@@ -5082,6 +5082,10 @@
         {
           "url": "https://www.instagram.com/p/DgyzN0yTSPK/",
           "observedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg7HVGzEwiQ/",
+          "observedAt": "2026-12-16"
         }
       ],
       "period": {
@@ -5200,7 +5204,7 @@
         }
       ],
       "rawData": {
-        "entryText": "空宙空地 O×S 10周年記念公演『西へ』 — 12/18 19:00、12/19 14:00／18:00、12/20 11:00／15:00、東文化小劇場（東区）。作・演出：関戸哲也。前売 一般3,800円、U22 2,200円、高校生以下1,000円。当日券は各前売＋200円（一般4,000円・U22 2,400円・高校生以下1,200円、空席がある場合のみ・現金支払いのみ）。上演時間 約1時間40分（休憩なし）。受付開始は開演40分前、開場は開演30分前。未就学児入場不可。",
+        "entryText": "空宙空地 O×S 10周年記念公演『西へ』 — 12/18 19:00、12/19 14:00／18:00、12/20 11:00／15:00、東文化小劇場（東区）。作・演出：関戸哲也。前売 一般3,800円、U22 2,200円、高校生以下1,000円。当日券は各前売＋200円（一般4,000円・U22 2,400円・高校生以下1,200円、空席がある場合のみ・現金支払いのみ）。上演時間 約1時間40分（休憩なし）。受付開始は開演40分前、開場は開演30分前。未就学児入場不可。 フラッシュ点滅シーンが10秒弱あります。U22・高校生は身分証提示。専用駐車場なし（公共交通機関推奨、近隣ライブによる混雑注意）。",
         "dateText": "12月18日（金）〜20日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "aichi-12-17",
@@ -5221,6 +5225,10 @@
         {
           "url": "https://www.instagram.com/p/Dg2KkwcFApe/",
           "observedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg9F9DxE6od/",
+          "observedAt": "2026-12-16"
         }
       ],
       "period": {
@@ -5343,11 +5351,15 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://lp.p.pia.jp/article/news/512880/index.html",
           "observedAt": null
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000279.000021465.html",
+          "observedAt": "2026-12-16"
         }
       ],
       "period": {
@@ -5387,7 +5399,9 @@
               "dateTime": "2026-12-20T16:30:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "runningTime": "5分",
+          "doorsOpen": "45分前"
         },
         "ticketInfo": {
           "prices": [
@@ -5433,7 +5447,7 @@
         }
       ],
       "rawData": {
-        "entryText": "30-DELUX NAGOYA 5周年記念 STAGE『DoえりゃーX 名古屋！』 — 12/19 12:30／17:30、12/20 12:00／16:30、中川文化小劇場（中川区）。一般6,800円、プレミアム9,800円、当日7,500円。",
+        "entryText": "30-DELUX NAGOYA 5周年記念 STAGE『DoえりゃーX 名古屋！』 — 12/19 12:30／17:30、12/20 12:00／16:30、中川文化小劇場（中川区）。一般6,800円、プレミアム9,800円、当日7,500円。各回出演キャストが異なります。各公演カーテンコールでキャスト挨拶（5分程度）。受付は開演60分前、ロビー・客席開場は45分前。プレミアムチケットはアフターイベント・お見送り付き（終演後約5分後に開始）。未就学児入場不可。",
         "dateText": "12月19日（土）〜20日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "aichi-12-19",
@@ -5601,11 +5615,15 @@
       "kpnShowId": "6156efd0-c6c7-4069-a5f2-1338f2521d23",
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://soejimaikon.wixsite.com/mu-fu-ron/公演・イベント情報",
           "observedAt": null
+        },
+        {
+          "url": "https://www.instagram.com/p/DgzdeTNBjLD/",
+          "observedAt": "2026-12-16"
         }
       ],
       "period": {
@@ -5737,7 +5755,7 @@
         }
       ],
       "rawData": {
-        "entryText": "夢腐論（ムフロン）聖夜壊III『狂死孤ノ夜／磔』 — 12/24（木）18:30【罪】／21:00【罪】、12/25（金）16:00【罪】／18:30【罰】／21:00【罰】、12/26（土）13:30【罰】／16:00【罪】／18:30【罰】、シアターココ（千種区・池下）。作・演出：殺処分71。出演：北杜災禍（夢腐論）、草野.com（疑似餌）、紺留留亜（劇団｢羽｣）、山田真誠、はんぺんゆきな（愛知淑徳大学演劇研究会「月とカニ」）、岩田沙樹（HAIR OF THE DOG）、東山桔梗・今際零伍（愛知淑徳大学演劇研究会「月とカニ」）、他。【罪】【罰】は回によって異なるエンディング。一般 前売2,000円、一般 当日2,000円、U22 前売1,500円、U22 当日1,500円、高校生 前売500円（いずれも当日精算、予約・当日同額）、道連レ割A［2名］3,000円・B［3名］3,500円・C［4名］4,000円（道連レ割と高校生は予約のみ・各回枚数限定）、リピート割−500円（半券持参）。15歳未満入場不可。上演時間約60分予定。受付・開場は開演20分前。全席自由席（各回20席程度）。",
+        "entryText": "夢腐論（ムフロン）聖夜壊III『狂死孤ノ夜／磔』 — 12/24（木）18:30【罪】／21:00【罪】、12/25（金）16:00【罪】／18:30【罰】／21:00【罰】、12/26（土）13:30【罰】／16:00【罪】／18:30【罰】、シアターココ（千種区・池下）。作・演出：殺処分71。出演：北杜災禍（夢腐論）、草野.com（疑似餌）、紺留留亜（劇団｢羽｣）、山田真誠、はんぺんゆきな（愛知淑徳大学演劇研究会「月とカニ」）、岩田沙樹（HAIR OF THE DOG）、東山桔梗・今際零伍（愛知淑徳大学演劇研究会「月とカニ」）、他。【罪】【罰】は回によって異なるエンディング。一般 前売2,000円、一般 当日2,000円、U22 前売1,500円、U22 当日1,500円、高校生 前売500円（いずれも当日精算、予約・当日同額）、道連レ割A［2名］3,000円・B［3名］3,500円・C［4名］4,000円（道連レ割と高校生は予約のみ・各回枚数限定）、リピート割−500円（半券持参）。15歳未満入場不可。上演時間約60分予定。受付・開場は開演20分前。全席自由席（各回20席程度）。 日替わり演者：甘原瑕疵［12/24のみ］、租ヱ島遺恨［12/25のみ］、伊澄瑞記［12/26のみ］。",
         "dateText": "12月24日（木）〜26日（土）",
         "region": "愛知県名古屋市",
         "catalogId": "tuiho-12-10",
@@ -5754,6 +5772,14 @@
         {
           "url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005353/1031076/1031173/1031172.html",
           "observedAt": null
+        },
+        {
+          "url": "https://www.instagram.com/p/DgpRfC9IHJ3/",
+          "observedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dgl6OypoEe_/",
+          "observedAt": "2026-12-16"
         }
       ],
       "period": {
@@ -5767,7 +5793,8 @@
           "performanceType": "single",
           "plays": [
             {
-              "title": "ハナレ"
+              "title": "ハナレ",
+              "cast": "かめやま しょーけい\nひびの わたる\n伊藤 すみか"
             }
           ]
         },
@@ -5790,7 +5817,7 @@
               "notes": ""
             }
           ],
-          "runningTime": "約60分",
+          "runningTime": "約65分",
           "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
@@ -5837,7 +5864,7 @@
         }
       ],
       "rawData": {
-        "entryText": "はぴえん堂 第3回公演『ハナレ』 — 12/26（土）15:00／19:00、12/27（日）15:00、御浪町ホール（岐阜県岐阜市）。一般 前売1,800円、当日2,000円、学生U25 前売1,000円、学生U25 当日1,000円。約60分。開場は開演30分前。未就学児入場不可。",
+        "entryText": "はぴえん堂 第3回公演『ハナレ』 — 12/26（土）15:00／19:00、12/27（日）15:00、御浪町ホール（岐阜県岐阜市）。一般 前売1,800円、当日2,000円、学生U25 前売1,000円、学生U25 当日1,000円。上演時間約65分を予定。開場は開演30分前。未就学児入場不可。出演者変更（12/6告知）：茜＝ふくとみ こずえ、奈津子＝永 満月（音声）。他出演：かめやま しょーけい、ひびの わたる、伊藤 すみか（劇団win'5）、大洞 ケビン。",
         "dateText": "12月26日（土）〜27日（日）",
         "region": "岐阜県岐阜市",
         "catalogId": "gifu-12-4",
@@ -7159,11 +7186,15 @@
       "kpnShowId": "94018f8f-1035-49fe-ac15-9bc65dd538a2",
       "catalogCategory": "main",
       "collectedAt": "2026-11-22",
-      "verificationStatus": "partially_verified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.instagram.com/p/Df_U0sbEbaC/",
           "observedAt": null
+        },
+        {
+          "url": "https://docs.google.com/forms/d/1eySsj8QuQwDfLmIlTsfbl2dRQMXMak_5TMImh29wS7Y/viewform",
+          "observedAt": "2026-12-16"
         }
       ],
       "period": {
@@ -7209,10 +7240,28 @@
               "dateTime": "2026-12-20T15:00:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "runningTime": "約100分",
+          "doorsOpen": "開演20分前"
         },
         "ticketInfo": {
-          "prices": [],
+          "prices": [
+            {
+              "type": "一般",
+              "advancePrice": 2000,
+              "doorPrice": 2500
+            },
+            {
+              "type": "U25",
+              "advancePrice": 1000,
+              "doorPrice": null
+            },
+            {
+              "type": "U18",
+              "advancePrice": 500,
+              "doorPrice": null
+            }
+          ],
           "bookingUrls": [
             {
               "title": "チケット予約",
@@ -7235,21 +7284,36 @@
         {
           "type": "一般",
           "amount": 2000,
-          "priceTiming": "unknown"
+          "priceTiming": "advance"
+        },
+        {
+          "type": "一般",
+          "amount": 2500,
+          "priceTiming": "door"
         },
         {
           "type": "U25",
           "amount": 1000,
-          "priceTiming": "unknown"
+          "priceTiming": "advance"
+        },
+        {
+          "type": "一般",
+          "amount": 1500,
+          "priceTiming": "door"
         },
         {
           "type": "U18",
           "amount": 500,
-          "priceTiming": "unknown"
+          "priceTiming": "advance"
+        },
+        {
+          "type": "一般",
+          "amount": 1000,
+          "priceTiming": "door"
         }
       ],
       "rawData": {
-        "entryText": "fuzzy m. Arts No.033『マチマチのマッチマッチのマチ』 — 12/18（金）19:30、12/19（土）13:00／17:00、12/20（日）11:00／15:00、シアターココ（千種区・池下）。作・演出：石田まさかづ。一般2,000円、U25 1,000円、U18 500円。上演時間は未確認。",
+        "entryText": "fuzzy m. Arts No.033『マチマチのマッチマッチのマチ』 — 12/18（金）19:30、12/19（土）13:00／17:00、12/20（日）11:00／15:00、シアターココ（千種区・池下）。作・演出：石田まさかづ。一般 前売2,000円・当日2,500円、U25 前売1,000円・当日1,500円、U18 前売500円・当日1,000円。上演時間約100分。受付・開場は開演20分前。途中入場不可。未就学児入場不可。",
         "dateText": "12月18日（金）〜20日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "wk1122-14",
@@ -8484,6 +8548,269 @@
         "region": "愛知県名古屋市",
         "catalogId": "wk1213-04",
         "sourceType": "Instagram"
+      }
+    },
+    {
+      "externalId": "muse-260102",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-16",
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.toyohashi-at.jp/event/performance.php?id=2176",
+          "observedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.siscompany.com/produce/lineup/hatenai/",
+          "observedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.siscompany.com/news/article.php?id=447",
+          "observedAt": "2026-12-16"
+        }
+      ],
+      "period": {
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-20"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "シス・カンパニー",
+          "performanceName": "『果てない ～甦る母篇～』豊橋公演",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "果てない ～甦る母篇～",
+              "playwright": "蓬莱竜太",
+              "director": "蓬莱竜太",
+              "cast": "大竹しのぶ\n井上芳雄\n伊藤沙莉\n名村辰\n江口のりこ\n高橋克実"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "穂の国とよはし芸術劇場PLAT 主ホール",
+          "venueAddress": "愛知県豊橋市西小田原町123番地"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2026-12-18T17:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-19T13:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-19T17:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-20T13:00:00+09:00",
+              "notes": ""
+            }
+          ],
+          "runningTime": "約1時間45分",
+          "doorsOpen": "開演30分前"
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://w.pia.jp/t/hatenai/"
+            }
+          ]
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "会場公式",
+              "url": "https://www.toyohashi-at.jp/event/performance.php?id=2176"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "S席",
+          "amount": 12000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "A席",
+          "amount": 9000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "注釈付きS席",
+          "amount": 11000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "注釈付きA席",
+          "amount": 8000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "立見券",
+          "amount": 4500,
+          "priceTiming": "unknown"
+        }
+      ],
+      "rawData": {
+        "entryText": "シス・カンパニー『果てない ～甦る母篇～』豊橋公演 — 12/18（金）17:00、12/19（土）13:00／17:00、12/20（日）13:00、穂の国とよはし芸術劇場PLAT 主ホール（愛知県豊橋市西小田原町123番地）。作・演出：蓬莱竜太。出演：大竹しのぶ、井上芳雄、伊藤沙莉、名村辰、江口のりこ、高橋克実。全席指定 S席12,000円、A席9,000円、注釈付きS席11,000円、注釈付きA席8,000円、立見券4,500円。上演時間約1時間45分（休憩なし）。開場は開演30分前。小学生未満入場不可。託児サービスは12/19（土）13:00の回のみ。主催：サンライズプロモーション大阪。",
+        "dateText": "12月18日（金）〜20日（日）",
+        "region": "愛知県豊橋市",
+        "catalogId": "wk1216-01",
+        "sourceType": "会場公式"
+      }
+    },
+    {
+      "externalId": "muse-260103",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-16",
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.tsuhisai-ars.jp/event/44108/",
+          "observedAt": "2026-12-16"
+        }
+      ],
+      "period": {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "第七劇場",
+          "performanceName": "音楽劇『まほうのふえ』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "まほうのふえ",
+              "playwright": "第七劇場"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "津市河芸公民館 大ホール",
+          "venueAddress": "三重県津市河芸浜田742"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2026-12-20T15:00:00+09:00",
+              "notes": ""
+            }
+          ],
+          "doorsOpen": "14:30"
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://teket.jp/8776/78910"
+            }
+          ]
+        },
+        "linksInfo": {
+          "relatedLinks": [],
+          "officialHp": "https://www.tsuhisai-ars.jp/event/44108/"
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一律",
+          "amount": 1000,
+          "priceTiming": "unknown"
+        }
+      ],
+      "rawData": {
+        "entryText": "第七劇場 音楽劇『まほうのふえ』 — 12/20（日）15:00、津市河芸公民館 大ホール（三重県津市河芸浜田742）。構成・演出・美術：鳴海康平（第七劇場）。全席自由 一律1,000円（当日券も前売と同額）。開場14:30、終演予定16:00。未就学児入場不可。主催：津市久居アルスプラザ、制作：第七劇場、協力：劇団そらのゆめ。",
+        "dateText": "12月20日（日）",
+        "region": "三重県津市",
+        "catalogId": "wk1216-02",
+        "sourceType": "公式サイト"
+      }
+    },
+    {
+      "externalId": "muse-260105",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-16",
+      "verificationStatus": "partially_verified",
+      "sources": [
+        {
+          "url": "https://m-rintaro.jimdofree.com/",
+          "observedAt": "2026-12-16"
+        }
+      ],
+      "period": {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-31"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "芝居屋杜川リンタロウ",
+          "performanceName": "PICO2年末公演2026『～PICO2死す！～』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "～PICO2死す！～"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "PICO2",
+          "venueAddress": "愛知県名古屋市北区山田1-1-43"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2026-12-29T19:30:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-30T14:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-30T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-31T11:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2026-12-31T15:00:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [],
+          "officialHp": "https://m-rintaro.jimdofree.com/"
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [],
+      "rawData": {
+        "entryText": "PICO2年末公演2026『～PICO2死す！～』 — 12/29（火）19:30、12/30（水）14:00／18:00、12/31（木）11:00／15:00、PICO2（愛知県名古屋市北区山田1-1-43）。主宰：芝居屋杜川リンタロウ。料金未確認。上演時間は未確認。",
+        "dateText": "12月29日（火）〜31日（木）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1216-04",
+        "sourceType": "公式サイト"
       }
     }
   ]
