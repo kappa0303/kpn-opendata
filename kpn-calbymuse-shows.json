@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-12-16T05:07:26+09:00",
+  "exportedAt": "2026-12-20T05:11:28+09:00",
   "catalogCounts": {
-    "main": 96,
+    "main": 99,
     "reference": 0,
     "needs_review": 0,
-    "total": 96
+    "total": 99
   },
   "items": [
     {
@@ -4957,11 +4957,15 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://prtimes.jp/main/html/rd/p/000004334.000011710.html",
           "observedAt": null
+        },
+        {
+          "url": "https://ameblo.jp/actjp-news/entry-12987338016.html",
+          "observedAt": "2026-12-20"
         }
       ],
       "period": {
@@ -5016,7 +5020,7 @@
               "notes": "匠"
             }
           ],
-          "runningTime": "約2時間0分"
+          "runningTime": "115分"
         },
         "ticketInfo": {
           "prices": [],
@@ -5061,7 +5065,7 @@
         }
       ],
       "rawData": {
-        "entryText": "演劇組織KIMYO『ガンガラ』名古屋公演 — 12/17 19:00［匠］、12/18 14:00［匠］／19:00［翔］、12/19 14:00［翔］／19:00［翔］、12/20 12:00［匠］／17:00［匠］、愛知県芸術劇場 小ホール（東区）。作・演出：宮谷達也。一般A 6,000円、一般B 5,000円、U-22 3,000円、プレミアム11,000円。Wキャスト：佐藤匠［匠］／角田翔［翔］。各回のアフターイベント：ダンスショー（12/17・12/18夜）、ゲストトーク（12/18昼）、バーサス企画（12/19昼）、キャストトーク（12/19夜）、スピンオフシアター（12/20昼）、スペシャルパーティ（12/20夜）。上演時間 約2時間0分（休憩なし）。当日券は前売と同額、支払は当日精算のみ。",
+        "entryText": "演劇組織KIMYO『ガンガラ』名古屋公演 — 12/17 19:00［匠］、12/18 14:00［匠］／19:00［翔］、12/19 14:00［翔］／19:00［翔］、12/20 12:00［匠］／17:00［匠］、愛知県芸術劇場 小ホール（東区）。作・演出：宮谷達也。一般A 6,000円、一般B 5,000円、U-22 3,000円、プレミアム11,000円。Wキャスト：佐藤匠［匠］／角田翔［翔］。各回のアフターイベント：ダンスショー（12/17・12/18夜）、ゲストトーク（12/18昼）、バーサス企画（12/19昼）、キャストトーク（12/19夜）、スピンオフシアター（12/20昼）、スペシャルパーティ（12/20夜）。上演時間は本編115分、本編後の各イベントは20分前後（休憩なし）。当日券は前売と同額、支払は当日精算のみ。",
         "dateText": "12月17日（木）〜20日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "aichi-12-16",
@@ -5780,6 +5784,10 @@
         {
           "url": "https://www.instagram.com/p/Dgl6OypoEe_/",
           "observedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhHjJibq-op/",
+          "observedAt": "2026-12-20"
         }
       ],
       "period": {
@@ -5864,7 +5872,7 @@
         }
       ],
       "rawData": {
-        "entryText": "はぴえん堂 第3回公演『ハナレ』 — 12/26（土）15:00／19:00、12/27（日）15:00、御浪町ホール（岐阜県岐阜市）。一般 前売1,800円、当日2,000円、学生U25 前売1,000円、学生U25 当日1,000円。上演時間約65分を予定。開場は開演30分前。未就学児入場不可。出演者変更（12/6告知）：茜＝ふくとみ こずえ、奈津子＝永 満月（音声）。他出演：かめやま しょーけい、ひびの わたる、伊藤 すみか（劇団win'5）、大洞 ケビン。",
+        "entryText": "はぴえん堂 第3回公演『ハナレ』 — 12/26（土）15:00／19:00、12/27（日）15:00、御浪町ホール（岐阜県岐阜市）。一般 前売1,800円、当日2,000円、学生U25 前売1,000円、学生U25 当日1,000円。上演時間約65分を予定。開場は開演30分前。未就学児入場不可。出演者変更（12/6告知）：茜＝ふくとみ こずえ、奈津子＝永 満月（音声）。他出演：かめやま しょーけい、ひびの わたる、伊藤 すみか（劇団win'5）、大洞 ケビン。 上演前特別BGM（開演30分前から終演後まで、ゆかりのアーティスト5組の楽曲、全回共通）。",
         "dateText": "12月26日（土）〜27日（日）",
         "region": "岐阜県岐阜市",
         "catalogId": "gifu-12-4",
@@ -5876,7 +5884,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-13",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://busho-tai-blog.jp/wordpress/?p=31254",
@@ -5912,7 +5920,8 @@
               "dateTime": "2026-12-27T18:30:00+09:00",
               "notes": ""
             }
-          ]
+          ],
+          "runningTime": "約70分"
         },
         "ticketInfo": {
           "prices": [],
@@ -5933,7 +5942,7 @@
         }
       ],
       "rawData": {
-        "entryText": "名古屋おもてなし武将隊 第7回『演酣（えんもたけなわ）』 — （殺陣・舞・寸劇） 12/27 15:00／18:30、ナンジャーレ（中村区・亀島）。3,500円。",
+        "entryText": "名古屋おもてなし武将隊 第7回『演酣（えんもたけなわ）』 — （殺陣・舞・寸劇） 12/27 15:00／18:30、ナンジャーレ（中村区・亀島）。3,500円。 終演予定は昼16:10／夜19:40（各約70分）。",
         "dateText": "12月27日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "tuiho-12-12",
@@ -6342,7 +6351,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-19",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/headquarters/details/post_493.html",
@@ -6824,7 +6833,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-19",
-      "verificationStatus": "unverified",
+      "verificationStatus": "partially_verified",
       "sources": [
         {
           "url": "https://www.hi-seco.com/",
@@ -6838,15 +6847,43 @@
       "playData": {
         "mainInfo": {
           "company": "南山大学演劇部「HI-SECO」企画",
-          "performanceName": "2026年度卒業公演"
+          "performanceName": "2026年度卒業公演『ハルシネーション・イニシエーション』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "ハルシネーション・イニシエーション",
+              "playwright": "吉本悠香",
+              "director": "吉本悠香"
+            }
+          ]
         },
         "venueInfo": {
           "venue": "G/PIT",
           "venueAddress": "愛知県名古屋市中区栄1-23-30"
         },
         "scheduleInfo": {
-          "performances": [],
-          "scheduleDetails": "開演時刻は未確認のため個別日時は生成していない"
+          "performances": [
+            {
+              "dateTime": "2027-02-19T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-20T13:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-20T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-21T11:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-21T16:00:00+09:00",
+              "notes": ""
+            }
+          ]
         },
         "ticketInfo": {
           "prices": [],
@@ -6860,7 +6897,7 @@
       },
       "rawPrices": [],
       "rawData": {
-        "entryText": "南山大学演劇部「HI-SECO」企画 2026年度卒業公演 — 2/19（金）〜21（日）、G/PIT（中区）。作品名・開演時刻・料金は未確認。南山大学演劇部の卒業公演。",
+        "entryText": "南山大学演劇部「HI-SECO」企画 2026年度卒業公演『ハルシネーション・イニシエーション』 — 2/19（金）18:00、2/20（土）13:00／18:00、2/21（日）11:00／16:00、G/PIT（中区）。脚本・演出：吉本悠香。南山大学演劇部の卒業公演。料金は未確認。",
         "dateText": "2月19日（金）〜21日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "ext16-0107",
@@ -7010,11 +7047,15 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-11-22",
-      "verificationStatus": "unverified",
+      "verificationStatus": "partially_verified",
       "sources": [
         {
           "url": "https://meniconart.or.jp/aoi_info/lineup2026/",
           "observedAt": null
+        },
+        {
+          "url": "https://meniconart.or.jp/aoi_schedule/yokubou/",
+          "observedAt": "2026-12-20"
         }
       ],
       "period": {
@@ -7040,8 +7081,25 @@
           "venueAddress": "愛知県名古屋市中区葵三丁目21番19号（Menicon Theater Aoi Bldg.内）"
         },
         "scheduleInfo": {
-          "performances": [],
-          "scheduleDetails": "開演時刻は未確認のため個別日時は生成していない"
+          "performances": [
+            {
+              "dateTime": "2027-03-12T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-03-13T12:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-03-13T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-03-14T12:00:00+09:00",
+              "notes": ""
+            }
+          ],
+          "doorsOpen": "開演30分前"
         },
         "ticketInfo": {
           "prices": [],
@@ -7053,9 +7111,35 @@
         },
         "miscInfo": {}
       },
-      "rawPrices": [],
+      "rawPrices": [
+        {
+          "type": "前方席",
+          "amount": 5000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "一般",
+          "amount": 4500,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "土曜夜割）",
+          "amount": 4000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "U25",
+          "amount": 1000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "障がい者割引",
+          "amount": 2000,
+          "priceTiming": "unknown"
+        }
+      ],
       "rawData": {
-        "entryText": "メニコン シアターAoi 芸術監督作品『欲望という名の電車』 — 3/12〜14、メニコン シアターAoi（中区）。作：テネシー・ウィリアムズ、翻訳：小田島恒志、演出：山口茜。出演：清水由紀、菅沼翔也、安藤絵美、尾﨑優人、空沢しんか、福田勝明、佐治なげる、夏目美和子、堀江善弘ほか。全4ステージ予定。チケット一般販売は2027年1月16日10時スタート。開演時刻・料金は未確認。",
+        "entryText": "メニコン シアターAoi 芸術監督作品『欲望という名の電車』 — 3/12（金）18:00、3/13（土）12:00／18:00、3/14（日）12:00、メニコン シアターAoi（中区）。作：テネシー・ウィリアムズ、翻訳：小田島恒志、演出：山口茜。出演：清水由紀、菅沼翔也、安藤絵美、尾﨑優人、空沢しんか、福田勝明、佐治なげる、夏目美和子、堀江善弘ほか。全席指定 前方席5,000円、一般4,500円、一般（土曜夜割）4,000円、U25 1,000円、障がい者割引2,000円。開場は開演30分前、受付開始は45分前。3/13 12:00は託児サービス、3/13 18:00は土曜夜割・プレトーク、3/14 12:00は観劇サポート（字幕タブレット等）あり。一般発売は1月16日10時、劇場WEB会員先行は1月9日から13日まで。上演時間は未確認。",
         "dateText": "3月12日（金）〜14日（日）",
         "region": "愛知県名古屋市",
         "catalogId": "wk1122-12",
@@ -7632,7 +7716,7 @@
             },
             {
               "dateTime": "2026-12-24T19:00:00+09:00",
-              "notes": "A"
+              "notes": ""
             },
             {
               "dateTime": "2026-12-25T12:30:00+09:00",
@@ -7640,7 +7724,7 @@
             },
             {
               "dateTime": "2026-12-25T19:00:00+09:00",
-              "notes": "B"
+              "notes": ""
             },
             {
               "dateTime": "2026-12-26T12:30:00+09:00",
@@ -7749,7 +7833,7 @@
         }
       ],
       "rawData": {
-        "entryText": "昇り鯉『スキヤキ』 — 12/23（水）19:00［A］、12/24（木）12:30［B］／19:00［A］、12/25（金）12:30［A］／19:00［B］、12/26（土）12:30［B］／15:30［A］／18:30［B］、12/27（日）12:30［A］／15:30［B］／18:30［A］、12/28（月）12:30［B］／19:00［A］、12/29（火）12:30［B］／15:30［A］／18:30［B］、スタジオオール（中村区）。全16回。脚本：鳳いく太、演出：林優（劇団わに社）。丸地ひより（一のぞみとWキャスト）は全回出演し回替わりで役を交代。一般 前売2,800円、当日3,300円、学生 前売2,000円、学生 当日2,500円。アフターイベント付きチケット8,000円（対象は2公演のみ、各回限定10名、別フォームで事前精算）。全席自由。開場は開演30分前。上演時間は約1時間15分。",
+        "entryText": "昇り鯉『スキヤキ』 — 12/23（水）19:00［A］、12/24（木）12:30［B］／19:00［A］、12/25（金）12:30［A］／19:00［B］、12/26（土）12:30［B］／15:30［A］／18:30［B］、12/27（日）12:30［A］／15:30［B］／18:30［A］、12/28（月）12:30［B］／19:00［A］、12/29（火）12:30［B］／15:30［A］／18:30［B］、スタジオオール（中村区）。全16回。脚本：鳳いく太、演出：林優（劇団わに社）。丸地ひより（一のぞみとWキャスト）は全回出演し回替わりで役を交代。一般 前売2,800円、当日3,300円、学生 前売2,000円、学生 当日2,500円。アフターイベント付きチケット8,000円（12/24 19:00回・12/25 19:00回、各回限定10名、事前決済のみ）。全席自由。開場は開演30分前。上演時間は約1時間15分。",
         "dateText": "12月23日（水）〜29日（火）",
         "region": "愛知県名古屋市",
         "catalogId": "wk1123-04",
@@ -7997,7 +8081,7 @@
       "kpnShowId": null,
       "catalogCategory": "main",
       "collectedAt": "2026-12-06",
-      "verificationStatus": "unverified",
+      "verificationStatus": "verified",
       "sources": [
         {
           "url": "https://www.bunka758.or.jp/event/headquarters/details/_saiyu_taisen.html",
@@ -8732,7 +8816,7 @@
         }
       ],
       "rawData": {
-        "entryText": "第七劇場 音楽劇『まほうのふえ』 — 12/20（日）15:00、津市河芸公民館 大ホール（三重県津市河芸浜田742）。構成・演出・美術：鳴海康平（第七劇場）。全席自由 一律1,000円（当日券も前売と同額）。開場14:30、終演予定16:00。未就学児入場不可。主催：津市久居アルスプラザ、制作：第七劇場、協力：劇団そらのゆめ。",
+        "entryText": "第七劇場 音楽劇『まほうのふえ』 — 12/20（日）15:00、津市河芸公民館 大ホール（三重県津市河芸浜田742）。構成・演出・美術：鳴海康平（第七劇場）。全席自由 一律1,000円（当日券も前売と同額）。開場14:30、終演予定16:00。未就学児入場不可。主催：津市久居アルスプラザ、制作：第七劇場、協力：劇団そらのゆめ。 当日券は当日13:00から河芸公民館1階ロビー特設カウンターで販売（前売と同額）。",
         "dateText": "12月20日（日）",
         "region": "三重県津市",
         "catalogId": "wk1216-02",
@@ -8804,12 +8888,310 @@
         },
         "miscInfo": {}
       },
-      "rawPrices": [],
+      "rawPrices": [
+        {
+          "type": "入場料",
+          "amount": 1900,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "学生",
+          "amount": 1000,
+          "priceTiming": "unknown"
+        }
+      ],
       "rawData": {
-        "entryText": "PICO2年末公演2026『～PICO2死す！～』 — 12/29（火）19:30、12/30（水）14:00／18:00、12/31（木）11:00／15:00、PICO2（愛知県名古屋市北区山田1-1-43）。主宰：芝居屋杜川リンタロウ。料金未確認。上演時間は未確認。",
+        "entryText": "PICO2年末公演2026『～PICO2死す！～』 — 12/29（火）19:30、12/30（水）14:00／18:00、12/31（木）11:00／15:00、PICO2（愛知県名古屋市北区山田1-1-43）。主宰：芝居屋杜川リンタロウ。入場料1,900円、学生1,000円。上演時間は未確認。",
         "dateText": "12月29日（火）〜31日（木）",
         "region": "愛知県名古屋市",
         "catalogId": "wk1216-04",
+        "sourceType": "公式サイト"
+      }
+    },
+    {
+      "externalId": "muse-270065",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-20",
+      "verificationStatus": "partially_verified",
+      "sources": [
+        {
+          "url": "https://tickets.blancoclub2025.com",
+          "observedAt": "2026-12-20"
+        }
+      ],
+      "period": {
+        "startDate": "2027-01-07",
+        "endDate": "2027-01-10"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "ブランコクラブ",
+          "performanceName": "実験公演 fig.1『少女が堕つる地獄について』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "少女が堕つる地獄について",
+              "playwright": "仲村類",
+              "director": "仲村類",
+              "cast": "ル那阿月\n加藤はるか\nナカムラルビイ\n日下真緒\n田口佳名子"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "円頓寺Les Piliers",
+          "venueAddress": "愛知県名古屋市西区那古野1-18-2"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2027-01-07T19:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-08T14:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-08T19:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-09T14:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-09T18:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-10T12:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-10T16:00:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [
+            {
+              "type": "一般",
+              "advancePrice": 3500,
+              "doorPrice": 4000
+            }
+          ],
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://tickets.blancoclub2025.com"
+            }
+          ]
+        },
+        "linksInfo": {
+          "relatedLinks": [],
+          "officialHp": "https://tickets.blancoclub2025.com"
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 3500,
+          "priceTiming": "advance"
+        },
+        {
+          "type": "一般",
+          "amount": 4000,
+          "priceTiming": "door"
+        },
+        {
+          "type": "特別席：覗き見席",
+          "amount": 4500,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "地獄ツアー",
+          "amount": 10000,
+          "priceTiming": "unknown"
+        }
+      ],
+      "rawData": {
+        "entryText": "ブランコクラブ実験公演 fig.1『少女が堕つる地獄について』 — 1/7（木）19:00、1/8（金）14:00／19:00、1/9（土）14:00／18:00、1/10（日）12:00／16:00、円頓寺Les Piliers（愛知県名古屋市西区那古野1-18-2）。原案：夢野久作『少女地獄』、脚本・演出：仲村類、音楽：ナカムラルビイ。出演：ル那阿月、加藤はるか、ナカムラルビイ、日下真緒、田口佳名子。前売3,500円、当日4,000円。特別席：覗き見席4,500円、地獄ツアー10,000円。チケット発売は2026年10月25日開始。上演時間は未確認。",
+        "dateText": "1月7日（木）〜10日（日）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1220-01",
+        "sourceType": "公式サイト"
+      }
+    },
+    {
+      "externalId": "muse-270068",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-20",
+      "verificationStatus": "partially_verified",
+      "sources": [
+        {
+          "url": "https://form1ssl.fc2.com/form/?id=3bc195c2318a2589",
+          "observedAt": "2026-12-20"
+        },
+        {
+          "url": "https://aichinow.pref.aichi.jp/spots/detail/956",
+          "observedAt": "2026-12-20"
+        }
+      ],
+      "period": {
+        "startDate": "2027-02-26",
+        "endDate": "2027-02-27"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "Fine プロジェクト",
+          "performanceName": "第1回公演『カフェルームFine ～せつなく甘い紅茶編～』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "カフェルームFine ～せつなく甘い紅茶編～"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "文化のみち百花百草",
+          "venueAddress": "愛知県名古屋市東区白壁4-91"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2027-02-26T11:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-26T14:30:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-27T11:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-02-27T14:30:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": [
+            {
+              "title": "チケット予約",
+              "url": "https://form1ssl.fc2.com/form/?id=3bc195c2318a2589"
+            }
+          ]
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "チケットサービス",
+              "url": "https://form1ssl.fc2.com/form/?id=3bc195c2318a2589"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "料金",
+          "amount": 3500,
+          "priceTiming": "unknown"
+        }
+      ],
+      "rawData": {
+        "entryText": "Fine プロジェクト第1回公演『カフェルームFine ～せつなく甘い紅茶編～』 — 2/26（金）11:00／14:30、2/27（土）11:00／14:30、文化のみち百花百草（愛知県名古屋市東区白壁4-91）。料金3,500円（予約・当日共、入館料込み・1口お茶付き）。出演者・上演時間は未確認。",
+        "dateText": "2月26日（金）〜27日（土）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1220-04",
+        "sourceType": "チケットサービス"
+      }
+    },
+    {
+      "externalId": "muse-270071",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-20",
+      "verificationStatus": "partially_verified",
+      "sources": [
+        {
+          "url": "https://hotchkiss.jp/akumade/",
+          "observedAt": "2026-12-20"
+        }
+      ],
+      "period": {
+        "startDate": "2027-04-09",
+        "endDate": "2027-04-11"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "劇団ホチキス",
+          "performanceName": "第54回本公演『アクマで仮契約』愛知公演",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "アクマで仮契約"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "長久手市文化の家 森のホール",
+          "venueAddress": "愛知県長久手市野田農201番地"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2027-04-09T19:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-04-10T13:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-04-10T17:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-04-11T12:00:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [],
+          "officialHp": "https://hotchkiss.jp/akumade/"
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 7500,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "スーパープレミアム席",
+          "amount": 11000,
+          "priceTiming": "unknown"
+        }
+      ],
+      "rawData": {
+        "entryText": "劇団ホチキス 第54回本公演『アクマで仮契約』愛知公演 — 4/9（金）19:00、4/10（土）13:00／17:00、4/11（日）12:00、長久手市文化の家 森のホール（愛知県長久手市野田農201番地）。一般7,500円、スーパープレミアム席11,000円（前売・当日共通、全席指定）。上演時間は未発表。東京公演は4/1〜5。",
+        "dateText": "4月9日（金）〜11日（日）",
+        "region": "愛知県長久手市",
+        "catalogId": "wk1220-07",
         "sourceType": "公式サイト"
       }
     }
