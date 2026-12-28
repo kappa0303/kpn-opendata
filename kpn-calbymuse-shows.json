@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1",
   "dataSource": "muse",
-  "exportedAt": "2026-12-27T05:09:11+09:00",
+  "exportedAt": "2026-12-29T08:38:30+09:00",
   "catalogCounts": {
-    "main": 102,
+    "main": 103,
     "reference": 0,
     "needs_review": 0,
-    "total": 102
+    "total": 103
   },
   "items": [
     {
@@ -7384,6 +7384,95 @@
         "region": "愛知県名古屋市",
         "catalogId": "wk1216-04",
         "sourceType": "公式サイト"
+      }
+    },
+    {
+      "externalId": "muse-260106",
+      "kpnShowId": null,
+      "catalogCategory": "main",
+      "collectedAt": "2026-12-29",
+      "verificationStatus": "partially_verified",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DhaeSPMn2zm/",
+          "observedAt": "2026-12-29"
+        }
+      ],
+      "period": {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-03"
+      },
+      "playData": {
+        "mainInfo": {
+          "company": "まつプロ",
+          "performanceName": "第13回公演『春を、待つ／父よ』",
+          "performanceType": "single",
+          "plays": [
+            {
+              "title": "春を、待つ／父よ",
+              "playwright": "川本麻里那",
+              "director": "川本麻里那",
+              "cast": "はらでい!"
+            }
+          ]
+        },
+        "venueInfo": {
+          "venue": "G/PIT",
+          "venueAddress": "愛知県名古屋市中区栄1-23-30"
+        },
+        "scheduleInfo": {
+          "performances": [
+            {
+              "dateTime": "2026-12-31T19:30:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-02T13:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-02T17:00:00+09:00",
+              "notes": ""
+            },
+            {
+              "dateTime": "2027-01-03T18:00:00+09:00",
+              "notes": ""
+            }
+          ]
+        },
+        "ticketInfo": {
+          "prices": [],
+          "bookingUrls": []
+        },
+        "linksInfo": {
+          "relatedLinks": [
+            {
+              "title": "X（手動提供）",
+              "url": "https://www.instagram.com/p/DhaeSPMn2zm/"
+            }
+          ]
+        },
+        "miscInfo": {}
+      },
+      "rawPrices": [
+        {
+          "type": "一般",
+          "amount": 3000,
+          "priceTiming": "unknown"
+        },
+        {
+          "type": "高校生以下",
+          "amount": 0,
+          "priceTiming": "unknown",
+          "note": "無料"
+        }
+      ],
+      "rawData": {
+        "entryText": "まつプロ第13回公演『春を、待つ／父よ』 — 12/31（木）19:30、1/2（土）13:00／17:00、1/3（日）18:00（全4回）、G/PIT（愛知県名古屋市中区栄1-23-30 中京ビル1階）。作・演出：川本麻里那。出演：はらでい!（劇団あおきりみかん）、水上翔斗。一般3,000円、高校生以下無料。上演時間は未確認。俳優ワークショップ併催（12/30・12/31・1/3 各13時から16時、参加料は各回3千円、参加者は公演料金千円引き）。",
+        "dateText": "12月31日（木）〜1月3日（日）",
+        "region": "愛知県名古屋市",
+        "catalogId": "wk1229-01",
+        "sourceType": "X（手動提供）"
       }
     },
     {
